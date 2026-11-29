@@ -1,0 +1,2287 @@
+# File Name: Holy-Bible---Holy-Bible---Japanese---Japanese-Freedom-Bible---Analysis.txt
+# File Size: 200805      
+# File Date: 11/27/2026 16:20:05
+# File Purpose: Supporting resource for the Aionian Bible project
+# File Location: https://resources.AionianBible.org
+# File Copyright: Creative Commons Attribution No Derivative Works 4.0, 2018-2026
+# File Generator: ABCMS (alpha)
+# File Accuracy: Contact publisher with corrections to file format or content
+# Publisher Name: Nainoia Inc
+# Publisher Contact: https://www.AionianBible.org/Publisher
+# Publisher Mission: https://www.AionianBible.org/Preface
+# Publisher Website: https://NAINOIA-INC.signedon.net
+# Publisher Facebook: https://www.Facebook.com/AionianBible
+# Bible Name: フリーダム バイブル
+# Bible Name English: Japanese Freedom Bible
+# Bible Language: 日本語
+# Bible Language English: Japanese
+# Bible Copyright Format: Creative Commons Attribution 4.0 International, 2018-2026
+# Bible Copyright Text: Public Domain
+# Bible Source: eBible.org and friends
+# Bible Source Version: 11/25/2026
+# Bible Source Link: https://ebible.org/details.php?id=jpnm
+# Bible Source Year: 2026
+#
+# Following are analyses of the source Bible text and the resulting Aionian Edition text.
+# Problems are noted and comparing past and updated analyses shows regressions and improvements.
+# Some analyses are relevant only to the Aionian Bible project and others are relevant to everyone.
+# Also note the Aionian Bible project reversifies to the KJV standard and reports variances.
+# Search for these words below: NOTICE, WARNING, and ERROR
+#
+
+BIBLE	ANALYSIS	CATEGORY	INPUT	RESULT	STATUS
+
+# ENCODING
+Japanese---Japanese-Freedom-Bible	ENCODING	Source	Holy-Bible---Japanese---Japanese-Freedom-Bible---Source-Edition.VPL.txt	UTF-8	NOTICE
+Japanese---Japanese-Freedom-Bible	ENCODING	Aionian	Holy-Bible---Japanese---Japanese-Freedom-Bible---Aionian-Edition.noia	UTF-8	NOTICE
+
+# FILE BYTES
+Japanese---Japanese-Freedom-Bible	BYTES	Source	bytes / chars	5390081 / 2021007 (multi-byte)	NOTICE
+Japanese---Japanese-Freedom-Bible	BYTES	Aionian	bytes / chars	5604747 / 2234851 (multi-byte)	NOTICE
+Japanese---Japanese-Freedom-Bible	BYTES	SourceClean	bytes / chars	5389272 / 2020198 (multi-byte)	NOTICE
+Japanese---Japanese-Freedom-Bible	BYTES	AionianClean	bytes / chars	5600619 / 2231507 (multi-byte)	NOTICE
+
+# AIONIAN VERSE COUNTS - LOOKING FOR 264
+Japanese---Japanese-Freedom-Bible	AIONIAN	Aionian	book-not-exist	0	NOTICE
+Japanese---Japanese-Freedom-Bible	AIONIAN	Aionian	book-exist-not-defined	0	NOTICE
+Japanese---Japanese-Freedom-Bible	AIONIAN	Aionian	book-defined-not-exist	0	NOTICE
+Japanese---Japanese-Freedom-Bible	AIONIAN	Aionian	missing-chapter	0	NOTICE
+Japanese---Japanese-Freedom-Bible	AIONIAN	Aionian	missing-verse	0	NOTICE
+Japanese---Japanese-Freedom-Bible	AIONIAN	Aionian	aionian-verses	264	NOTICE
+Japanese---Japanese-Freedom-Bible	AIONIAN	Aionian	tested-verses	264	NOTICE
+
+# UNPRINTABLE
+Japanese---Japanese-Freedom-Bible	UNPRINTABLE	Source	count	0	NOTICE
+Japanese---Japanese-Freedom-Bible	UNPRINTABLE	Aionian	count	0	NOTICE
+
+# UNICODE
+Japanese---Japanese-Freedom-Bible	UNICODE	Summary	(-)Orginal	27	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Summary	(+)Aionian	54	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source(-)	Basic Latin : (G)	2338	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source(-)	Basic Latin : ( )	76644	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source(-)	Basic Latin : (1)	30444	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source(-)	Basic Latin : (:)	31103	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source(-)	CJK Symbols and Punctuation : (。)	58847	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source(-)	Basic Latin : (\n)	31103	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source(-)	Basic Latin : (2)	21666	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source(-)	Basic Latin : (3)	12261	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source(-)	Basic Latin : (4)	9145	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source(-)	Basic Latin : (5)	7042	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source(-)	Basic Latin : (6)	6463	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source(-)	Basic Latin : (7)	5910	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source(-)	Basic Latin : (8)	5769	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source(-)	Basic Latin : (9)	5632	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source(-)	Basic Latin : (0)	5298	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source(-)	Basic Latin : (O)	6692	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source(-)	Basic Latin : (L)	2580	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source(-)	Basic Latin : (U)	3508	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source(-)	Basic Latin : (S)	6397	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source(-)	Basic Latin : (R)	4160	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source(-)	Basic Latin : (T)	2754	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source(-)	Basic Latin : (A)	9145	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source(-)	Basic Latin : (K)	2686	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source(-)	CJK Symbols and Punctuation : (　)	2	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source(-)	Basic Latin : (C)	4320	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source(-)	Basic Latin : (H)	4110	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source(-)	Basic Latin : (P)	3879	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Aionian(+)	Basic Latin : (0)	130579	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Aionian(+)	Basic Latin : (1)	42442	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Aionian(+)	Basic Latin : (\t)	124392	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Aionian(+)	Basic Latin : (G)	2350	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Aionian(+)	CJK Symbols and Punctuation : (。)	58774	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Aionian(+)	Basic Latin : (\n)	31097	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Aionian(+)	Basic Latin : (2)	31087	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Aionian(+)	Basic Latin : (3)	17181	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Aionian(+)	Basic Latin : (4)	20024	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Aionian(+)	Basic Latin : (5)	10272	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Aionian(+)	Basic Latin : (6)	10730	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Aionian(+)	Basic Latin : (7)	7446	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Aionian(+)	Basic Latin : (8)	7858	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Aionian(+)	Basic Latin : (9)	9295	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Aionian(+)	Basic Latin : ( )	15006	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Aionian(+)	Basic Latin : (()	338	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Aionian(+)	Basic Latin : (S)	6461	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Aionian(+)	Basic Latin : (h)	129	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Aionian(+)	Basic Latin : (e)	97	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Aionian(+)	Basic Latin : (o)	148	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Aionian(+)	Basic Latin : (l)	69	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Aionian(+)	Basic Latin : ())	338	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Aionian(+)	Basic Latin : (O)	6691	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Aionian(+)	Basic Latin : (L)	2584	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Aionian(+)	Basic Latin : (U)	3507	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Aionian(+)	Basic Latin : (R)	4159	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Aionian(+)	Basic Latin : (T)	2753	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Aionian(+)	Basic Latin : (A)	9151	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Aionian(+)	Basic Latin : (K)	2685	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Aionian(+)	Basic Latin : (C)	4317	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Aionian(+)	Basic Latin : (H)	4121	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Aionian(+)	Basic Latin : (P)	3884	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Aionian(+)	Basic Latin : (n)	201	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Aionian(+)	Basic Latin : (a)	199	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Aionian(+)	Basic Latin : (g)	213	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Aionian(+)	Basic Latin : (d)	16	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Aionian(+)	Latin Extended-A : (ē)	18	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Aionian(+)	Basic Latin : (s)	113	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Aionian(+)	Basic Latin : (i)	246	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Aionian(+)	Latin Extended-A : (ō)	168	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Aionian(+)	Basic Latin : (,)	8	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Aionian(+)	Basic Latin : (t)	6	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Aionian(+)	Basic Latin : (:)	2	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Aionian(+)	Basic Latin : (m)	7	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Aionian(+)	Basic Latin : (r)	11	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Aionian(+)	Basic Latin : (b)	10	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Aionian(+)	Basic Latin : (u)	2	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Aionian(+)	Basic Latin : (c)	2	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Aionian(+)	Basic Latin : (p)	1	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Aionian(+)	Basic Latin : (k)	1	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Aionian(+)	Basic Latin : (-)	1	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Aionian(+)	Basic Latin : (.)	1	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Aionian(+)	Basic Latin : (y)	14	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Aionian(+)	Latin-1 Supplement: (ï)	2	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	Basic Latin : (G)	2338	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	Basic Latin : (E)	10914	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	Basic Latin : (N)	3679	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	Basic Latin : ( )	76644	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	Basic Latin : (1)	30444	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	Basic Latin : (:)	31103	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (初)	337	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	Hiragana : (め)	9455	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	Hiragana : (に)	51245	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Symbols and Punctuation : (、)	70610	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (神)	5565	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	Hiragana : (は)	46976	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (天)	1065	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	Hiragana : (と)	31610	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (地)	3799	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	Hiragana : (を)	44555	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (創)	56	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (造)	752	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	Hiragana : (さ)	14958	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	Hiragana : (れ)	30430	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	Hiragana : (た)	77168	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Symbols and Punctuation : (。)	58847	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	Basic Latin : (\n)	31103	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	Basic Latin : (2)	21666	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (形)	108	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	Hiragana : (な)	39487	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	Hiragana : (く)	9724	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	Hiragana : (む)	1733	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	Hiragana : (し)	34388	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (闇)	167	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	Hiragana : (が)	28934	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (深)	283	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (淵)	31	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	Hiragana : (の)	88610	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (面)	224	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (覆)	353	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	Hiragana : (っ)	22131	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	Hiragana : (て)	33796	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	Hiragana : (い)	37219	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (霊)	727	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (水)	843	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (舞)	53	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	Basic Latin : (3)	12261	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (言)	9063	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	Hiragana : (わ)	12692	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Symbols and Punctuation : (「)	6608	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (光)	686	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	Hiragana : (あ)	26498	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Symbols and Punctuation : (」)	6492	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	Hiragana : (す)	16147	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	Hiragana : (る)	34438	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	Basic Latin : (4)	9145	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (見)	4082	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (良)	674	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (分)	4231	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	Hiragana : (け)	6254	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	Hiragana : (ら)	32746	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	Basic Latin : (5)	7042	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (昼)	135	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (夜)	379	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (呼)	806	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	Hiragana : (ば)	2908	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (夕)	174	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	Hiragana : (り)	13844	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (朝)	239	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (第)	540	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (一)	3675	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (日)	2665	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	Basic Latin : (6)	6463	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (間)	1432	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (大)	1575	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (空)	264	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	Hiragana : (よ)	12715	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	Basic Latin : (7)	5910	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (下)	1034	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (上)	3602	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	Hiragana : (そ)	18022	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	Hiragana : (う)	15594	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	Basic Latin : (8)	5769	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (二)	1887	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	Basic Latin : (9)	5632	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	Hiragana : (つ)	4591	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (場)	853	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (所)	1492	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (集)	682	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	Hiragana : (ま)	13162	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (乾)	70	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (現)	341	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	Basic Latin : (0)	5298	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (海)	422	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (青)	261	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (草)	209	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (生)	1481	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	Hiragana : (え)	10063	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	Hiragana : (せ)	5514	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (種)	283	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (結)	368	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	Hiragana : (ぶ)	1211	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	Hiragana : (ぞ)	404	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (類)	67	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (実)	823	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (果)	451	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (樹)	7	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (木)	644	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (三)	910	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	Hiragana : (も)	15574	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (季)	22	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (節)	60	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (年)	876	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	Hiragana : (で)	24257	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (照)	47	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	Hiragana : (き)	9850	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (方)	1515	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (治)	340	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (小)	369	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (星)	75	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Symbols and Punctuation : (々)	3276	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (配)	297	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (置)	634	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (四)	687	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (物)	2465	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (群)	501	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (満)	576	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	Hiragana : (ち)	14821	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	Hiragana : (ふ)	299	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (鳥)	144	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (飛)	78	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	Hiragana : (べ)	6222	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (中)	2252	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (動)	343	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (翼)	96	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (祝)	399	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (福)	474	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (増)	199	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (五)	627	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	Hiragana : (み)	3567	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (出)	2934	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (家)	2523	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (畜)	156	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (這)	34	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (獣)	170	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	Hiragana : (か)	23875	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (似)	53	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (人)	11397	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	Hiragana : (ろ)	2752	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (魚)	65	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (全)	1538	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (彼)	15127	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	Hiragana : (ご)	1234	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (自)	3941	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (身)	1052	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	Hiragana : (こ)	17226	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (男)	887	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (女)	2219	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (従)	973	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (表)	63	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (与)	1521	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (食)	1412	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (命)	1497	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (非)	239	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (常)	254	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (六)	344	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (万)	611	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (象)	23	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (完)	197	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (成)	243	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (七)	711	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (仕)	766	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (事)	562	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (終)	329	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (休)	83	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (聖)	1301	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (別)	390	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	Hiragana : (ざ)	418	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (記)	410	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (録)	65	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (主)	9495	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	Hiragana : (だ)	8535	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (野)	627	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (低)	122	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (雨)	121	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (降)	206	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	Hiragana : (お)	3209	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	Hiragana : (ず)	2114	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (土)	361	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (耕)	49	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (霧)	3	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (立)	2044	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (潤)	20	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (鼻)	33	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (息)	1476	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (吹)	159	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (込)	339	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (者)	8579	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (東)	207	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	Katakana : (エ)	9828	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	Katakana : (デ)	2381	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	Katakana : (ン)	5509	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (園)	111	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (植)	90	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (好)	100	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (央)	37	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (善)	105	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (悪)	1252	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (知)	2182	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (識)	138	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (川)	477	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (流)	299	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (源)	12	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (名)	1154	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	Katakana : (ピ)	208	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	Katakana : (シ)	4130	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	Katakana : (ョ)	105	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (金)	690	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	Katakana : (ハ)	1791	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	Katakana : (ビ)	2713	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	Katakana : (ラ)	5979	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (巡)	140	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	Katakana : (ブ)	2718	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	Katakana : (リ)	3218	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	Katakana : (ウ)	1074	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	Katakana : (ム)	3740	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	Katakana : (マ)	1776	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	Katakana : (メ)	770	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	Katakana : (ノ)	345	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	Katakana : (ギ)	475	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	Katakana : (ホ)	493	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	Katakana : (ク)	1070	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	Katakana : (ュ)	1396	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	Katakana : (ヒ)	497	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	Katakana : (ケ)	724	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	Katakana : (ル)	9460	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	Katakana : (ア)	6947	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	Katakana : (ッ)	383	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (前)	2129	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	Katakana : (ユ)	1289	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	Katakana : (ー)	1179	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	Katakana : (フ)	2045	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	Katakana : (テ)	2264	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	Katakana : (ス)	6194	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (取)	1611	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (守)	594	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	Hiragana : (じ)	2412	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	Hiragana : (ど)	3096	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (思)	773	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (必)	327	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (死)	1353	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	Hiragana : (ぬ)	320	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (助)	354	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (手)	2010	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (何)	1183	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (連)	701	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (来)	3160	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	Hiragana : (ん)	4254	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (眠)	161	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (落)	289	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (骨)	135	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (肉)	401	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (塞)	53	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (私)	10634	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Symbols and Punctuation : (『)	1821	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Symbols and Punctuation : (』)	1666	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	Hiragana : (ぼ)	582	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	Hiragana : (ゆ)	1106	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (父)	1789	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (母)	346	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (離)	434	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (妻)	631	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (裸)	117	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (恥)	245	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (蛇)	60	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (最)	385	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (狡)	4	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (猾)	4	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (本)	237	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (当)	307	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (触)	145	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (決)	257	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (目)	1361	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (開)	323	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (賢)	55	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (望)	463	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (緒)	371	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (夫)	206	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	Katakana : (イ)	6601	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	Katakana : (チ)	62	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	Katakana : (ジ)	1018	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (葉)	1387	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	Hiragana : (ぎ)	849	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (合)	434	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (腰)	71	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (作)	195	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (涼)	7	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (頃)	20	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (歩)	588	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (音)	237	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (聞)	1643	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (御)	1492	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (避)	91	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (隠)	283	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	Hiragana : (び)	2647	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (声)	673	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (恐)	792	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (誰)	225	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (告)	922	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	Hiragana : (げ)	4063	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (欺)	130	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (呪)	195	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (腹)	115	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (進)	356	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (子)	6596	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (孫)	287	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (敵)	505	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (意)	445	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (頭)	864	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (打)	1029	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (砕)	246	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (傷)	220	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (苦)	739	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (産)	446	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (慕)	70	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (求)	680	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (支)	345	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	Katakana : (ダ)	3477	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (労)	147	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (得)	360	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (顔)	352	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (汗)	3	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	Katakana : (パ)	1203	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (帰)	569	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	Katakana : (バ)	1808	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (付)	134	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (皮)	135	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (衣)	389	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (着)	490	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (今)	1247	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (伸)	199	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (永)	397	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (遠)	618	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (送)	325	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (追)	547	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (放)	289	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	Hiragana : (へ)	2815	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (道)	860	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (向)	1179	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (回)	188	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (転)	33	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (炎)	42	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (剣)	462	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	Katakana : (カ)	1292	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (弟)	1229	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	Katakana : (ベ)	1375	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (羊)	891	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (飼)	117	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (時)	1452	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (経)	44	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (持)	1002	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (肥)	48	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (留)	302	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (怒)	532	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (伏)	284	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	Hiragana : (ぜ)	496	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (正)	543	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (罪)	1104	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (戸)	185	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (口)	828	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (待)	256	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (行)	4544	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (殺)	723	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (番)	96	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	Hiragana : (ょ)	660	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (血)	476	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (叫)	481	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (受)	1097	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (後)	971	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	Hiragana : (や)	1843	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (力)	900	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (逃)	464	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (亡)	23	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (罰)	146	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (重)	301	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (担)	166	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (倍)	59	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (復)	255	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (讐)	80	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (去)	711	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	Katakana : (ド)	1069	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (住)	1174	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (町)	1382	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (建)	410	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	Katakana : (ヤ)	3443	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	Katakana : (ト)	2490	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	Katakana : (ャ)	783	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	Katakana : (レ)	2582	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (幕)	621	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (竪)	53	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (琴)	78	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (笛)	96	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (奏)	28	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	Katakana : (・)	956	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (銅)	164	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (鉄)	99	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (刃)	53	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (鍛)	15	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (妹)	148	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	Katakana : (ナ)	1731	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (耳)	326	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (傾)	152	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (負)	251	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (若)	443	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (十)	1851	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (再)	324	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	Katakana : (セ)	1739	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	Katakana : (ツ)	959	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (代)	630	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (授)	68	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (始)	227	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (系)	76	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (図)	83	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (書)	676	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (百)	605	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (八)	194	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	Hiragana : (ほ)	1375	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (娘)	588	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (涯)	80	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (九)	114	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (共)	409	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (慰)	109	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (歳)	208	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	Katakana : (ペ)	753	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (美)	277	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (選)	302	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (争)	166	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	Katakana : (ネ)	815	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	Katakana : (ィ)	710	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (入)	1623	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (昔)	109	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (勇)	200	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (士)	265	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (高)	908	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (心)	1544	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (計)	130	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (悔)	74	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (痛)	80	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (消)	162	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (恵)	684	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (義)	859	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (世)	453	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (腐)	39	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (敗)	29	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (暴)	122	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (滅)	791	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	Katakana : (ゴ)	143	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	Katakana : (ェ)	998	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (箱)	250	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (舟)	100	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (部)	870	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (屋)	364	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (内)	318	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (側)	509	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (外)	454	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (塗)	72	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (長)	1220	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	Katakana : (キ)	1659	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (幅)	108	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (根)	106	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (設)	77	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (階)	57	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (層)	9	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (洪)	27	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (起)	643	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (絶)	236	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (契)	349	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (約)	533	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (匹)	91	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (雄)	427	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (雌)	101	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (延)	43	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (族)	913	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (皆)	607	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (清)	284	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (月)	399	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (裂)	204	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (窓)	46	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (閉)	118	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (続)	551	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (押)	107	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (浮)	22	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (勢)	260	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (加)	234	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (漂)	4	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (激)	292	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (山)	786	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (含)	19	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (残)	657	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (風)	198	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (引)	734	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (止)	95	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (減)	21	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (頂)	84	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (烏)	3	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (鳩)	61	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (足)	575	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (戻)	354	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (捕)	540	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (摘)	20	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	Katakana : (オ)	1221	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (度)	407	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (広)	303	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (祭)	1615	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (壇)	459	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (築)	143	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (焼)	614	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (芳)	44	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (香)	358	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (幼)	112	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (限)	68	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (蒔)	67	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (刈)	118	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (寒)	12	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (暑)	15	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (夏)	25	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (冬)	16	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (委)	63	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	Hiragana : (ね)	643	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (責)	165	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (任)	218	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (問)	86	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (兄)	889	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (断)	284	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (切)	540	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (雲)	159	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (虹)	6	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (農)	34	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (酒)	292	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (飲)	473	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (酔)	59	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (肩)	55	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (掛)	102	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (背)	365	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (覚)	213	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (末)	38	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	Katakana : (グ)	213	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	Katakana : (ワ)	73	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	Katakana : (ズ)	362	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	Katakana : (ァ)	787	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	Katakana : (ガ)	512	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	Katakana : (タ)	1113	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	Katakana : (ニ)	657	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (沿)	41	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (国)	1385	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (民)	2584	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (語)	1267	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (氏)	268	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	Katakana : (ミ)	907	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	Katakana : (プ)	939	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	Katakana : (サ)	2718	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	Katakana : (ロ)	2540	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (狩)	14	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (王)	3824	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	Katakana : (ボ)	266	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	Katakana : (ヘ)	552	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	Katakana : (モ)	2113	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (散)	165	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (境)	232	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (界)	277	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	Katakana : (ゲ)	275	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	Katakana : (ザ)	560	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (至)	319	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	Katakana : (ソ)	480	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	Katakana : (ヨ)	1743	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (域)	47	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (同)	699	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (用)	274	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (移)	107	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (平)	402	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (互)	229	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (石)	503	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (使)	662	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (漆)	9	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (喰)	9	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (瀝)	4	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (届)	91	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (塔)	46	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (企)	97	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (不)	643	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (可)	22	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (能)	93	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (混)	106	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (乱)	76	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (理)	441	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (解)	389	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (妊)	17	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (嫁)	55	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (発)	166	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (親)	216	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (示)	352	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (侮)	90	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (財)	135	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (通)	800	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (抜)	171	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (樫)	32	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (張)	174	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (西)	105	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (旅)	190	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (南)	149	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (飢)	155	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (饉)	94	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (寄)	322	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (近)	491	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	Hiragana : (づ)	511	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (性)	85	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (扱)	75	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (官)	294	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (召)	103	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (厚)	26	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (牛)	493	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	Hiragana : (ひ)	589	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (災)	353	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (迎)	197	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (銀)	394	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (多)	647	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (豊)	211	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (以)	328	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (牧)	209	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (左)	84	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (右)	228	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (帯)	134	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (渡)	673	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	Katakana : (ォ)	107	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (対)	646	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (極)	25	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (邪)	17	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (北)	171	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (数)	463	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (縦)	22	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (横)	151	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (戦)	782	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (谷)	201	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (塩)	53	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (反)	153	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (逆)	213	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (味)	141	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (荒)	628	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (返)	400	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (陣)	176	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (敷)	109	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (穴)	176	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (料)	93	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (奪)	333	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	Katakana : (コ)	844	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (盟)	11	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (訓)	47	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (練)	90	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (率)	66	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (跡)	59	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (襲)	96	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (撃)	60	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	Katakana : (ゼ)	615	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (司)	996	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (有)	313	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (誓)	406	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (糸)	115	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (富)	186	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (幻)	113	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (臨)	306	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (盾)	89	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (報)	306	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (継)	133	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	Hiragana : (ぐ)	516	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (仰)	288	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (信)	803	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (認)	109	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (導)	428	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (真)	463	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (半)	130	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (猛)	17	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (禽)	8	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (払)	164	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (沈)	86	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (怖)	88	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (確)	306	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (裁)	490	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (安)	473	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (先)	381	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (祖)	544	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (寿)	14	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (葬)	159	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (暗)	128	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (煙)	50	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (吐)	42	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (炉)	57	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (燃)	298	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (過)	353	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (河)	29	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (軽)	80	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (厳)	120	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (泉)	78	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (井)	67	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (割)	221	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (礼)	289	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (包)	126	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (買)	163	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (無)	184	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (破)	209	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (諸)	404	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (笑)	68	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (願)	411	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (君)	317	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (定)	605	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (施)	65	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (座)	665	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (走)	117	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (様)	95	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (少)	177	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (洗)	193	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (元)	90	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (気)	324	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (急)	142	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (早)	96	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (等)	42	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (麦)	172	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (粉)	105	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (菓)	31	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (柔)	28	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (調)	125	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (凝)	5	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (乳)	170	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (尋)	360	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (齢)	12	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (老)	298	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (喜)	828	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (否)	49	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (強)	450	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (公)	166	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (変)	183	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (赦)	189	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (答)	739	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (灰)	48	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (申)	44	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (暮)	110	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (門)	480	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (拝)	208	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (晩)	20	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (泊)	36	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (勧)	49	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (宴)	75	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (会)	766	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (催)	18	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (寝)	182	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (隅)	54	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (囲)	385	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (関)	112	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (係)	27	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (陰)	91	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (退)	176	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	Halfwidth and Fullwidth Forms : (！)	137	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (判)	109	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (遭)	23	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (詰)	34	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (壊)	149	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (疲)	68	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (婿)	46	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (遣)	563	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (冗)	3	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (談)	34	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (振)	204	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (救)	762	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (慈)	248	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (太)	112	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (陽)	99	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (昇)	45	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (硫)	15	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (黄)	24	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (火)	614	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (柱)	270	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (洞)	31	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (姉)	99	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (習)	29	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (翌)	68	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (昨)	15	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (夢)	104	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (潔)	20	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (白)	173	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (犯)	317	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (許)	93	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (預)	699	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (祈)	329	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (属)	142	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (考)	172	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (違)	50	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (千)	439	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (枚)	105	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (償)	74	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (癒)	161	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (胎)	85	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (固)	94	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (顧)	77	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (育)	62	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (盛)	32	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (袋)	70	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (載)	50	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (託)	35	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (尽)	450	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (灌)	3	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (弓)	82	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (泣)	216	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (射)	41	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (軍)	619	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (偽)	294	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (応)	124	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (情)	59	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (掘)	59	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (証)	291	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	Hiragana : (ゅ)	30	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (試)	119	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (愛)	691	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (鞍)	16	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (薪)	38	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (備)	217	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (並)	39	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (縛)	83	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (屠)	75	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (惜)	68	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (角)	206	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (茂)	32	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (辺)	98	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (砂)	47	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (城)	215	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (勝)	139	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	Katakana : (ゾ)	12	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (悼)	8	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (墓)	140	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (尊)	75	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (辞)	8	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (儀)	13	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (頼)	208	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (畑)	267	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (端)	96	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (譲)	11	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (価)	120	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (差)	103	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (商)	77	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (量)	90	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (管)	101	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (故)	20	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (郷)	18	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (品)	158	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (携)	97	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	Katakana : (ポ)	153	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (汲)	19	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (功)	25	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (処)	125	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (桶)	11	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (黙)	115	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (輪)	115	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (首)	177	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (腕)	104	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (教)	568	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (捨)	321	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (傍)	10	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (整)	109	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (荷)	111	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (件)	35	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (話)	335	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (接)	36	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (飾)	115	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (服)	278	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (贈)	83	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (幾)	58	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (乗)	160	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (想)	21	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (次)	279	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (村)	101	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (宿)	247	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (営)	301	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (体)	587	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (双)	10	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (赤)	48	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (毛)	113	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (熟)	64	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (静)	90	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (獲)	56	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (煮)	39	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (権)	197	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (利)	236	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (売)	147	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (豆)	7	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (令)	277	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (掟)	177	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (滞)	59	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (在)	90	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (戯)	4	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (収)	125	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (穫)	88	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (栄)	558	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (埋)	6	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (湧)	13	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (友)	121	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (憎)	198	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (害)	180	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (武)	115	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (器)	362	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (矢)	79	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (筒)	7	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (肌)	10	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (滑)	21	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (招)	85	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (巻)	97	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (露)	37	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (穀)	262	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (新)	216	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (震)	137	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (喪)	21	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (伝)	269	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (恨)	5	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (晴)	10	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (忘)	123	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (失)	206	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (嫌)	90	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (段)	45	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (束)	167	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (遂)	80	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (油)	363	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (注)	469	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (路)	47	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (抱)	121	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (酬)	45	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (弱)	126	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (姿)	104	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (期)	76	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (婚)	82	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (週)	28	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (換)	27	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (疎)	2	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (覧)	82	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (拒)	82	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (膝)	20	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (訴)	147	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (格)	49	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (闘)	9	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (幸)	182	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (運)	233	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (恋)	10	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (雇)	48	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (除)	186	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (働)	287	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (占)	85	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (指)	342	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (要)	209	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (黒)	35	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (盗)	100	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (模)	27	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (枝)	154	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (筋)	30	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (態)	22	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (交)	91	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (尾)	28	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (相)	300	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (他)	172	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (虜)	44	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (歌)	406	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (愚)	234	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (探)	107	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (咎)	149	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (損)	42	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (補)	14	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (凍)	4	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (畏)	34	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (戒)	212	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (拠)	24	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (塚)	11	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	Katakana : (ゥ)	23	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (越)	134	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (悩)	72	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (値)	64	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (杖)	107	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (隔)	28	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (明)	380	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (存)	81	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (参)	4	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (辱)	109	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (優)	80	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (汚)	511	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (縁)	76	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (組)	86	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (花)	133	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (条)	7	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (和)	320	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (感)	181	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (防)	36	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (略)	119	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (忌)	232	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (遊)	39	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (替)	28	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (難)	248	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (周)	330	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (距)	3	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (婦)	53	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (温)	6	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (評)	62	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (色)	144	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (叱)	70	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (投)	286	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (剥)	10	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (隊)	366	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (没)	20	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (薬)	22	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (積)	35	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (益)	116	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (浸)	23	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (粗)	44	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (布)	236	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (役)	133	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (護)	55	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (衛)	106	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (務)	174	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (精)	36	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (舅)	2	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (脱)	77	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (保)	128	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (印)	95	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (章)	24	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (淫)	201	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (禁)	27	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (毎)	68	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (囚)	149	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (監)	79	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (獄)	54	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (献)	127	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (酌)	14	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (職)	115	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (芽)	39	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (咲)	17	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (房)	50	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (杯)	92	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (搾)	26	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (位)	55	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (籠)	27	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (吊)	10	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (誕)	8	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (丸)	31	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (葦)	32	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (痩)	10	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (岸)	59	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (茎)	6	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (穂)	75	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (細)	85	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (焦)	12	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (騒)	74	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (魔)	78	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (術)	57	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (師)	127	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (牢)	73	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (説)	46	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (速)	49	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (聡)	2	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (督)	147	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (徴)	32	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (威)	142	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (蓄)	57	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (提)	11	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (案)	26	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (亜)	108	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (麻)	125	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (鎖)	63	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (車)	251	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (各)	87	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (倉)	48	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (統)	33	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (隙)	3	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (直)	120	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (哀)	26	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (訳)	12	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (餌)	16	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (驚)	181	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (由)	170	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (髪)	66	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (悲)	201	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (警)	71	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (詳)	11	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (質)	88	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (往)	1	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (蜂)	20	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (蜜)	60	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (準)	45	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (奴)	212	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (隷)	212	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (額)	52	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (宝)	156	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (抑)	26	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (席)	51	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (卓)	67	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (順)	57	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (楽)	168	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (業)	203	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	General Punctuation : (―)	58	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (伴)	53	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (養)	75	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (窮)	16	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (乏)	53	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (誉)	131	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (員)	57	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (途)	56	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (及)	74	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (衰)	65	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (馬)	204	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (納)	129	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (床)	78	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (枕)	4	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (病)	293	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (絞)	15	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (贖)	367	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (挙)	18	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (活)	81	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (奔)	4	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (魂)	156	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (密)	33	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (議)	133	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (酷)	26	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (憤)	154	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (獅)	160	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (笏)	18	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (装)	67	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (歯)	55	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (船)	110	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (港)	7	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (達)	46	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (麗)	24	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (制)	44	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (噛)	2	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (迫)	100	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (糧)	19	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (珍)	1	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (供)	117	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (鹿)	25	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (壁)	284	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (攻)	149	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (揺)	156	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (岩)	160	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (丘)	93	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (貪)	23	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (狼)	15	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (医)	13	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (騎)	60	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (兵)	212	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (嘆)	149	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (棺)	3	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	Basic Latin : (X)	1213	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	Basic Latin : (O)	6692	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (貯)	12	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (蔵)	5	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (庫)	35	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (台)	285	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (坊)	3	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (庭)	175	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (浴)	6	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (侍)	17	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (胞)	20	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (仲)	100	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (槽)	3	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (異)	210	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (奥)	79	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (柴)	8	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (景)	7	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (履)	43	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (隣)	167	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (膚)	62	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (冒)	63	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (雪)	28	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (舌)	110	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (盲)	5	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (狙)	44	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (疫)	78	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (怠)	37	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (課)	22	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (貸)	49	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (株)	17	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (陥)	74	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (悟)	206	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (臣)	58	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (唇)	110	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (基)	96	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (団)	29	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (奇)	15	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (秘)	33	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (臭)	16	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (池)	40	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (領)	99	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (室)	17	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (鉢)	82	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (区)	47	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (依)	3	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (然)	102	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (両)	189	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	Hiragana : (ぱ)	41	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (腫)	35	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (宣)	220	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (雹)	35	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (雷)	40	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (稲)	42	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (免)	41	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (翻)	6	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (罠)	44	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (緑)	15	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (紅)	28	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (濃)	21	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (犠)	3	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (牲)	3	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (偉)	125	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (臼)	19	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (犬)	41	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (鳴)	141	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (衆)	396	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (鴨)	3	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (居)	44	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (菜)	11	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (添)	21	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (臓)	56	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (締)	38	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (念)	51	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (式)	15	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (徒)	177	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (暇)	3	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (折)	68	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (律)	520	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (法)	679	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (頑)	19	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (迷)	68	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (揮)	91	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (堂)	84	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (輝)	114	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (倒)	434	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (堤)	4	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (欲)	115	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (鉛)	9	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (賛)	153	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (溶)	32	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (嗣)	2	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (据)	86	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (踊)	28	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (甘)	34	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (鍋)	36	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (霜)	6	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (余)	33	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (虫)	26	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (熱)	137	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (薄)	22	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (壺)	29	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (程)	12	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (渇)	55	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (繰)	22	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (憶)	15	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (旗)	40	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (柄)	48	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (耐)	128	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (鷲)	38	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (刑)	106	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (響)	48	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (刻)	77	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (像)	302	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (敬)	157	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (姦)	74	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (具)	88	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (突)	111	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (裏)	97	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (誘)	43	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (拐)	3	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (療)	1	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (費)	21	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (癖)	4	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (泥)	35	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (棒)	75	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (銭)	16	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (骸)	23	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (借)	29	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (賃)	21	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (孤)	24	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (児)	19	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (貧)	213	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (唯)	10	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (瀆)	14	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (遅)	46	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (曲)	77	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (訟)	2	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (賄)	26	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (賂)	26	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (脂)	92	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (肪)	83	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (仇)	3	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (徹)	8	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (底)	32	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (読)	86	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (澄)	9	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (板)	119	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (紫)	55	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (緋)	51	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (撚)	29	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (織)	66	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (染)	18	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (灯)	12	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (縞)	13	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (胸)	82	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (型)	10	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (純)	92	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (環)	41	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (鋳)	53	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (工)	120	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (机)	30	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (枠)	18	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (皿)	42	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (燭)	52	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (芯)	14	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (寸)	28	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (垂)	54	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (釘)	37	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (刺)	84	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (繍)	18	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (網)	69	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (片)	25	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (奉)	177	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (粋)	19	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (巧)	32	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (彫)	76	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (列)	50	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (晶)	8	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (碧)	7	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (玉)	11	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (個)	34	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (編)	13	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (襟)	2	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (裾)	33	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (鈴)	8	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (札)	5	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (冠)	77	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (肝)	14	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (腎)	18	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (糞)	24	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	Halfwidth and Fullwidth Forms : (（)	74	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	Halfwidth and Fullwidth Forms : (）)	74	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (塊)	10	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (盤)	19	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (液)	10	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (桂)	6	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (菖)	4	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (蒲)	4	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (技)	14	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (般)	11	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	Katakana : (ヌ)	115	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (英)	8	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (匠)	4	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (堕)	20	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (懇)	12	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (字)	125	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (文)	51	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (我)	6	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (討)	30	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (瞬)	17	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (促)	9	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (紡)	6	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (機)	42	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (超)	18	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (材)	34	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (鏡)	13	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (総)	116	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	Basic Latin : (L)	2580	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	Basic Latin : (V)	1263	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (雛)	15	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (羽)	60	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (欠)	66	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (炒)	8	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (裕)	10	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (算)	17	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (嘘)	6	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (還)	6	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (磨)	14	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (謝)	170	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (的)	159	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (叔)	8	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (俗)	6	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (豚)	25	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (鷹)	4	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (鵜)	2	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (跳)	23	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (脚)	11	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (斑)	14	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (点)	45	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (規)	63	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (患)	81	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (慢)	69	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (化)	9	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (癬)	15	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (剃)	21	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (鈍)	14	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (疹)	1	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (革)	35	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (製)	10	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (侵)	12	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (杉)	85	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (眉)	1	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (削)	6	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (漏)	37	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (泌)	1	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (唾)	8	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (炭)	27	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (里)	18	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (慎)	41	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (原)	23	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (偶)	144	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (競)	9	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (錯)	2	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (為)	3	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (慣)	38	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (拾)	34	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (遇)	10	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (危)	33	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (険)	36	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (素)	10	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (媒)	16	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (赴)	5	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (捜)	94	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (測)	95	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (睾)	3	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (膿)	1	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (潰)	1	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (了)	2	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (仮)	23	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (庵)	17	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (粛)	4	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (派)	40	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (柳)	6	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (涜)	42	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (古)	49	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (久)	15	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (資)	14	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (却)	5	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (遺)	21	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (脅)	21	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (凶)	6	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (耗)	1	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (懲)	56	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (廃)	83	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (呆)	3	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	Basic Latin : (U)	3508	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	Basic Latin : (M)	4064	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (簿)	17	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (登)	56	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (査)	12	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (譜)	3	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (括)	1	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (就)	75	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (杭)	9	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (際)	45	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (疑)	15	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	General Punctuation : (—)	4	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (膨)	10	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (握)	20	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (特)	17	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (酢)	6	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (汁)	11	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (干)	60	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (刀)	6	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (改)	90	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (効)	33	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (圧)	21	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (掲)	27	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (序)	18	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (鎮)	4	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (駆)	48	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (鮮)	3	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (惨)	11	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (短)	23	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (忠)	80	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (謎)	7	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (偵)	29	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (察)	31	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (忍)	83	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (朽)	34	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (貞)	10	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (普)	6	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (験)	8	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (封)	44	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (虐)	144	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (迂)	2	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (毒)	36	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (竿)	36	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (斜)	8	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (貴)	71	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (堅)	158	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (詠)	1	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (妨)	30	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (狭)	15	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (垣)	19	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (弄)	2	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (述)	20	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (歓)	14	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (巣)	47	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (槍)	78	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (貫)	28	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (策)	16	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (伺)	29	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (拘)	7	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	Katakana : (ヴ)	2	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (貢)	34	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (適)	8	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (例)	22	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (征)	5	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (更)	10	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (脇)	54	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (坂)	20	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (線)	14	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (湖)	46	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (複)	1	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	Basic Latin : (D)	1959	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (題)	15	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (到)	14	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (踏)	113	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (励)	49	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (学)	124	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (嗅)	4	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (硬)	13	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (溢)	4	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (秋)	5	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (春)	6	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (惑)	92	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (倣)	14	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (懐)	12	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (墟)	40	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (隼)	1	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (昆)	1	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (債)	12	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (卑)	26	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (困)	18	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (錐)	1	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (鎌)	16	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (遜)	9	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (写)	12	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (頬)	15	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (胃)	2	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (唱)	17	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (森)	64	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (斧)	21	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (標)	12	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (塁)	22	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (惹)	1	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (爪)	6	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (抗)	17	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (漢)	3	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (卵)	12	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (欄)	2	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (繁)	27	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (排)	1	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (泄)	1	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (娼)	27	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (稼)	2	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (控)	11	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (飽)	5	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (状)	51	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (靴)	3	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (升)	6	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (瞭)	3	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (核)	1	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (症)	1	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (枯)	63	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (胴)	3	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (瘍)	1	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (狂)	35	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (崩)	32	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (宙)	3	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (伐)	4	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (滴)	20	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (吸)	7	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (醇)	1	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (蹴)	2	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (牙)	17	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (嘲)	17	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (慮)	21	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (研)	10	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (躍)	7	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	Basic Latin : (J)	4975	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	Basic Latin : (S)	6397	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (浅)	23	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (瀬)	6	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (綱)	36	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (将)	11	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (礎)	11	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (套)	18	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (挟)	3	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (繕)	4	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (都)	104	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (挑)	17	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (健)	31	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (江)	6	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (陵)	1	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (誤)	12	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (姻)	2	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (誠)	39	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (穏)	36	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (玄)	17	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (鍵)	13	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (屈)	16	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (邦)	105	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (容)	48	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (喉)	13	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (槌)	11	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (街)	4	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (豪)	7	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (華)	14	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (軌)	1	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (疾)	2	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (窟)	5	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (誇)	146	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (比)	27	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (茨)	26	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (宮)	231	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (懸)	6	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (影)	28	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (蔑)	24	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (蓋)	6	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (承)	11	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (奮)	40	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (訪)	24	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (狐)	8	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (潜)	5	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (扉)	37	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (弦)	29	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (殿)	274	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (客)	15	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (協)	15	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (敢)	13	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	Basic Latin : (R)	4160	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	Basic Latin : (T)	2754	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (画)	102	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (済)	18	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	Hiragana : (ゃ)	9	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	Basic Latin : (A)	9145	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (傲)	22	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (又)	2	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (釜)	12	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (執)	21	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (啓)	22	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (甚)	6	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (緩)	5	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (逸)	8	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (田)	5	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (舎)	10	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (快)	17	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (煩)	19	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (挨)	15	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (拶)	15	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (猶)	2	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (予)	17	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (冶)	7	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (畝)	8	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (範)	17	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (碑)	3	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (悠)	1	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (弾)	8	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (演)	5	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (兜)	6	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (綴)	1	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (鎧)	9	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (莫)	3	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (税)	46	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (熊)	15	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (鞘)	2	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (謀)	41	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (蚤)	2	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (弁)	44	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (駄)	22	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (痺)	15	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (斥)	1	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (候)	1	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (映)	9	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (堰)	1	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (桑)	13	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (梢)	5	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (鋭)	28	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (鞭)	5	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (市)	25	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (縄)	41	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (尻)	5	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (睦)	2	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (況)	5	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (紙)	77	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (鶴)	3	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (嘴)	1	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (窯)	2	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (独)	12	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (騾)	12	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (戮)	8	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (巨)	15	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (砦)	19	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (波)	31	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (萌)	1	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	Basic Latin : (K)	2686	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	Basic Latin : (I)	3278	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (給)	13	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (挽)	1	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (厩)	2	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (箴)	8	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (梁)	27	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	Hiragana : (ぴ)	1	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (笠)	1	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (円)	4	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (軸)	3	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (輻)	1	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (粘)	23	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (蝶)	2	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (厄)	1	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (随)	1	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (績)	54	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (貿)	3	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (易)	14	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (級)	1	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (猿)	2	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (謁)	4	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (輸)	2	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (妃)	39	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (修)	71	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (勤)	7	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (勉)	7	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Symbols and Punctuation : (　)	2	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (掃)	14	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (棄)	2	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (廷)	14	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (郭)	3	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (溝)	6	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (諾)	3	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (州)	55	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (吉)	1	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (兆)	2	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (忙)	3	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (党)	12	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (沃)	9	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (椅)	7	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (丈)	12	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (慌)	3	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (尿)	3	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (烈)	2	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (副)	3	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (粧)	3	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (宦)	38	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (便)	2	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (構)	9	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (賭)	2	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (鉤)	9	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (涙)	45	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (枷)	3	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	Basic Latin : (C)	4320	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	Basic Latin : (H)	4110	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (陶)	22	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (侯)	3	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (柏)	10	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (轟)	6	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (弔)	5	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (援)	4	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (憐)	2	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (壮)	7	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (政)	7	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (錬)	17	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (眼)	3	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (志)	13	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (筏)	1	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (署)	10	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (描)	10	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (航)	15	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (廊)	27	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (孔)	1	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (雀)	7	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (后)	1	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (腸)	4	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (裔)	3	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (恩)	5	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (註)	1	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (専)	18	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (歴)	2	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (史)	2	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (科)	1	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	Basic Latin : (Z)	1817	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (挫)	1	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (僚)	8	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (展)	1	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (究)	3	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (希)	60	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (林)	5	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (邸)	8	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (視)	9	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (瓦)	7	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (礫)	6	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (抵)	11	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (俸)	1	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (禄)	1	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	Halfwidth and Fullwidth Forms : (：)	7	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (戚)	1	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (佐)	1	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (諮)	1	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (勅)	3	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (宛)	4	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (顕)	1	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (彰)	1	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (省)	2	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (胆)	35	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (乞)	7	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (駿)	2	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (島)	50	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	Basic Latin : (B)	1450	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (虔)	53	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (吠)	1	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (蛾)	8	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (妬)	4	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (秤)	14	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (氷)	3	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (杼)	1	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (怪)	6	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (怯)	7	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (蜘)	2	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (蛛)	2	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (絡)	6	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (斗)	2	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (論)	70	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (嵐)	33	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (倦)	1	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (秩)	8	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (推)	9	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (尺)	5	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (劣)	11	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (匂)	1	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (苗)	3	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (縫)	6	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (筆)	7	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (殻)	13	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (髄)	6	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (濡)	2	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (泡)	6	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (虚)	8	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (鉱)	2	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (坑)	1	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (採)	1	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (珊)	2	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (瑚)	2	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (噂)	1	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (称)	31	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (微)	1	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (暖)	15	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (甲)	1	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (号)	3	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (吟)	7	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (眺)	10	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (蒸)	3	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (妙)	3	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (釣)	10	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (則)	10	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (喧)	1	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (崖)	6	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (肢)	1	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (蓮)	2	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (沼)	7	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (氾)	2	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (濫)	2	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (針)	9	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (銛)	1	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (暁)	9	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (貨)	24	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (幣)	2	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	Basic Latin : (P)	3879	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (詩)	111	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (捧)	2	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (瞳)	4	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (遮)	2	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (未)	10	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (脈)	1	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (募)	1	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (滝)	1	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (朗)	9	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (謙)	5	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (旨)	1	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (致)	17	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (璧)	1	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (擁)	3	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (酸)	10	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (漠)	13	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (乙)	2	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (幹)	4	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (宰)	1	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (籾)	1	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (斉)	7	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (憩)	4	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (寂)	4	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (朴)	1	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (請)	1	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (篇)	8	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (康)	7	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (猟)	1	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (蟻)	3	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (徳)	9	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (嫉)	1	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (苛)	2	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (惰)	5	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (矯)	5	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (冷)	11	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	Hiragana : (ぽ)	1	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (寛)	6	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (勘)	4	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (充)	1	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (帆)	6	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (殴)	10	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (曹)	1	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (濁)	4	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (獰)	2	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (熾)	1	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (魅)	5	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (粒)	14	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (蛭)	1	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (拭)	4	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (錘)	1	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (賜)	43	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (簡)	2	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (単)	1	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (呑)	1	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (観)	8	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (萎)	6	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (輿)	3	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (豹)	7	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (錠)	1	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (鋤)	4	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (峠)	1	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (阻)	3	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (伍)	1	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (剪)	1	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (漁)	10	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (梳)	1	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (努)	11	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (泳)	6	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (竜)	19	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (墨)	6	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (浄)	1	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (櫂)	3	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (沌)	1	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (湿)	3	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (松)	4	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (雅)	1	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (浪)	2	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (興)	1	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (沸)	1	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (燥)	1	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (溜)	3	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (悶)	2	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (繊)	1	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (涸)	1	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (朱)	2	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (渦)	1	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (冊)	2	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (購)	5	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (擦)	2	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (澱)	2	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (拗)	1	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (剛)	1	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (絹)	4	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (檻)	1	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (絆)	2	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (岐)	1	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (撫)	3	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (灼)	1	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (檀)	1	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (漕)	3	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (操)	3	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (陸)	20	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (棍)	5	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (索)	4	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (畳)	5	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (炊)	1	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (肋)	1	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (符)	1	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (堀)	1	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (局)	1	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (賊)	2	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (酵)	2	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (娠)	1	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (墾)	1	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (軒)	2	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (栽)	2	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (培)	2	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (藻)	1	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (鋼)	1	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (黴)	1	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (栗)	1	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (窩)	1	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (侶)	1	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (博)	4	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (箕)	2	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (畔)	2	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (院)	20	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (珠)	9	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (僕)	68	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (凪)	3	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (縮)	2	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (架)	88	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (盆)	4	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (幽)	2	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (肖)	3	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (銘)	3	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (宗)	7	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (膏)	3	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (鶏)	13	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (拳)	3	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (釈)	37	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (綿)	4	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (閣)	13	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (溺)	3	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (嬢)	2	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (障)	1	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (曇)	1	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (兼)	1	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (箇)	10	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (扇)	8	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	Hiragana : (ぷ)	2	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (被)	13	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (皇)	6	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (帝)	6	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (介)	9	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (蕩)	3	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (酩)	2	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (酊)	2	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (轄)	1	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (喩)	5	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (旬)	3	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (午)	8	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (著)	1	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (恍)	3	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (惚)	3	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (逮)	2	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (検)	1	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (衝)	1	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (看)	6	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (吏)	3	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (哲)	2	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (講)	1	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (祷)	1	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (劇)	2	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (享)	2	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (陪)	1	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (陛)	1	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (票)	1	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (沖)	4	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (錨)	7	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (礁)	2	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (浜)	2	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (舵)	3	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (潮)	1	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (痢)	1	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (己)	7	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (薦)	7	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (垢)	1	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (諭)	3	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (賞)	4	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (詮)	3	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (餐)	2	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (鑼)	1	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (凱)	1	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (旋)	1	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (因)	1	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (堪)	3	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (閥)	1	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (爆)	1	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (憂)	2	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (籍)	1	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (訣)	1	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (靱)	1	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (践)	1	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (偏)	1	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (臆)	2	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (疽)	1	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (廉)	1	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (宇)	1	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (拷)	1	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (辛)	1	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (渉)	1	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (荘)	1	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (億)	1	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (殉)	1	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (腿)	1	NOTICE
+Japanese---Japanese-Freedom-Bible	UNICODE	Source	CJK Unified Ideographs : (透)	1	NOTICE
+
+# VERSIFICATION
+Japanese---Japanese-Freedom-Bible	VERSIFICATION	Aionian	missing	042-LUK-017-036	WARN
+Japanese---Japanese-Freedom-Bible	VERSIFICATION	Aionian	missing	044-ACT-008-037	WARN
+Japanese---Japanese-Freedom-Bible	VERSIFICATION	Aionian	missing	044-ACT-015-034	WARN
+Japanese---Japanese-Freedom-Bible	VERSIFICATION	Aionian	missing	044-ACT-024-007	WARN
+Japanese---Japanese-Freedom-Bible	VERSIFICATION	Summary	missing	4	WARN
+Japanese---Japanese-Freedom-Bible	VERSIFICATION	Summary	extra	0	NOTICE
+
+# ENCLOSURES
+Japanese---Japanese-Freedom-Bible	ENCLOSURES	Source	()	0 / 0	NOTICE
+Japanese---Japanese-Freedom-Bible	ENCLOSURES	Source	[]	0 / 0	NOTICE
+Japanese---Japanese-Freedom-Bible	ENCLOSURES	Source	{}	0 / 0	NOTICE
+Japanese---Japanese-Freedom-Bible	ENCLOSURES	Source	<>	0 / 0	NOTICE
+Japanese---Japanese-Freedom-Bible	ENCLOSURES	Aionian	()	338 / 338	NOTICE
+Japanese---Japanese-Freedom-Bible	ENCLOSURES	Aionian	[]	0 / 0	NOTICE
+Japanese---Japanese-Freedom-Bible	ENCLOSURES	Aionian	\{\}	0 / 0	NOTICE
+Japanese---Japanese-Freedom-Bible	ENCLOSURES	Aionian	<>	0 / 0	NOTICE
+Japanese---Japanese-Freedom-Bible	ENCLOSURES	Summary	lines	0 / 0	NOTICE
+
+# UNEXPECTED
+Japanese---Japanese-Freedom-Bible	UNEXPECTED	Source/Aionian	(~)	0/0	NOTICE
+Japanese---Japanese-Freedom-Bible	UNEXPECTED	Source/Aionian	(`)	0/0	NOTICE
+Japanese---Japanese-Freedom-Bible	UNEXPECTED	Source/Aionian	(@)	0/0	NOTICE
+Japanese---Japanese-Freedom-Bible	UNEXPECTED	Source/Aionian	(#)	0/0	NOTICE
+Japanese---Japanese-Freedom-Bible	UNEXPECTED	Source/Aionian	($)	0/0	NOTICE
+Japanese---Japanese-Freedom-Bible	UNEXPECTED	Source/Aionian	(%)	0/0	NOTICE
+Japanese---Japanese-Freedom-Bible	UNEXPECTED	Source/Aionian	(^)	0/0	NOTICE
+Japanese---Japanese-Freedom-Bible	UNEXPECTED	Source/Aionian	(&)	0/0	NOTICE
+Japanese---Japanese-Freedom-Bible	UNEXPECTED	Source/Aionian	(*)	0/0	NOTICE
+Japanese---Japanese-Freedom-Bible	UNEXPECTED	Source/Aionian	(_)	0/0	NOTICE
+Japanese---Japanese-Freedom-Bible	UNEXPECTED	Source/Aionian	(+)	0/0	NOTICE
+Japanese---Japanese-Freedom-Bible	UNEXPECTED	Source/Aionian	(=)	0/0	NOTICE
+Japanese---Japanese-Freedom-Bible	UNEXPECTED	Source/Aionian	(|)	0/0	NOTICE
+Japanese---Japanese-Freedom-Bible	UNEXPECTED	Source/Aionian	(\)	0/0	NOTICE
+Japanese---Japanese-Freedom-Bible	UNEXPECTED	Source/Aionian	(/)	0/0	NOTICE
+Japanese---Japanese-Freedom-Bible	UNEXPECTED	Source/Aionian	Summary	0/0	NOTICE
+
+# NUMERALS
+Japanese---Japanese-Freedom-Bible	NUMERALS	Source	count	0	NOTICE
+Japanese---Japanese-Freedom-Bible	NUMERALS	Aionian	16	041-MAR-016-009 (note: The most reliable and earliest manuscripts do not include Mark 16:9-20.) さて、週の初めの日の朝早く、イエスはよみがえり、まずマグダラのマリアに現れた。イエスは以前、彼女から七つの悪霊を追い出されたのである。	WARN
+Japanese---Japanese-Freedom-Bible	NUMERALS	Aionian	count	1	WARN
+
+# CHECK DATA
+
+# COMPARE TEXT WITH VERSE CAPTIONS
+
+# RAWFIX CHANGES
+
+# SKIPPED
+
+# TALLIES
+
+# TEST WORDS
+
+# TEXT REPAIR
+
+# UNTRANSLATE COMPARE
+
+# UNTRANSLATE COUNT
+
+# UNTRANSLATE REVERSE
+
+# DONE THANK YOU AND YOU ARE WELCOME
