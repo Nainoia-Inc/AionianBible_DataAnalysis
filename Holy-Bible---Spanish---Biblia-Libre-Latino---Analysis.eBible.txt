@@ -1,0 +1,727 @@
+# File Name: Holy-Bible---Holy-Bible---Spanish---Biblia-Libre-Latino---Analysis.txt
+# File Size: 77981       
+# File Date: 11/27/2026 16:28:44
+# File Purpose: Supporting resource for the Aionian Bible project
+# File Location: https://resources.AionianBible.org
+# File Copyright: Creative Commons Attribution No Derivative Works 4.0, 2018-2026
+# File Generator: ABCMS (alpha)
+# File Accuracy: Contact publisher with corrections to file format or content
+# Publisher Name: Nainoia Inc
+# Publisher Contact: https://www.AionianBible.org/Publisher
+# Publisher Mission: https://www.AionianBible.org/Preface
+# Publisher Website: https://NAINOIA-INC.signedon.net
+# Publisher Facebook: https://www.Facebook.com/AionianBible
+# Bible Name: Santa Biblia Libre Latinoamericano
+# Bible Name English: Latin American Free Bible
+# Bible Language: Español
+# Bible Language English: Spanish
+# Bible Copyright Format: Creative Commons Attribution 4.0 International, 2018-2026
+# Bible Copyright Text: Public Domain
+# Bible Source: eBible.org and friends
+# Bible Source Version: 10/30/2026
+# Bible Source Link: https://ebible.org/details.php?id=spabll
+# Bible Source Year: 2026
+#
+# Following are analyses of the source Bible text and the resulting Aionian Edition text.
+# Problems are noted and comparing past and updated analyses shows regressions and improvements.
+# Some analyses are relevant only to the Aionian Bible project and others are relevant to everyone.
+# Also note the Aionian Bible project reversifies to the KJV standard and reports variances.
+# Search for these words below: NOTICE, WARNING, and ERROR
+#
+
+BIBLE	ANALYSIS	CATEGORY	INPUT	RESULT	STATUS
+
+# ENCODING
+Spanish---Biblia-Libre-Latino	ENCODING	Source	Holy-Bible---Spanish---Biblia-Libre-Latino---Source-Edition.VPL.txt	UTF-8	NOTICE
+Spanish---Biblia-Libre-Latino	ENCODING	Aionian	Holy-Bible---Spanish---Biblia-Libre-Latino---Aionian-Edition.noia	UTF-8	NOTICE
+
+# FILE BYTES
+Spanish---Biblia-Libre-Latino	BYTES	Source	bytes / chars	5422204 / 5263447 (multi-byte)	NOTICE
+Spanish---Biblia-Libre-Latino	BYTES	Aionian	bytes / chars	4581216 / 4446133 (multi-byte)	NOTICE
+Spanish---Biblia-Libre-Latino	BYTES	SourceClean	bytes / chars	5421399 / 5262642 (multi-byte)	NOTICE
+Spanish---Biblia-Libre-Latino	BYTES	AionianClean	bytes / chars	4577699 / 4442636 (multi-byte)	NOTICE
+
+# AIONIAN VERSE COUNTS - LOOKING FOR 264
+Spanish---Biblia-Libre-Latino	AIONIAN	Aionian	book-not-exist	0	NOTICE
+Spanish---Biblia-Libre-Latino	AIONIAN	Aionian	book-exist-not-defined	0	NOTICE
+Spanish---Biblia-Libre-Latino	AIONIAN	Aionian	book-defined-not-exist	0	NOTICE
+Spanish---Biblia-Libre-Latino	AIONIAN	Aionian	missing-chapter	0	NOTICE
+Spanish---Biblia-Libre-Latino	AIONIAN	Aionian	missing-verse	0	NOTICE
+Spanish---Biblia-Libre-Latino	AIONIAN	Aionian	aionian-verses	264	NOTICE
+Spanish---Biblia-Libre-Latino	AIONIAN	Aionian	tested-verses	264	NOTICE
+
+# UNPRINTABLE
+Spanish---Biblia-Libre-Latino	UNPRINTABLE	Source	count	0	NOTICE
+Spanish---Biblia-Libre-Latino	UNPRINTABLE	Aionian	count	0	NOTICE
+
+# UNICODE
+Spanish---Biblia-Libre-Latino	UNICODE	Summary	(-)Orginal	94	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Summary	(+)Aionian	93	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Source(-)	Basic Latin : (G)	4285	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Source(-)	Basic Latin : (E)	24278	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Source(-)	Basic Latin : (N)	7950	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Source(-)	Basic Latin : ( )	941357	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Source(-)	Basic Latin : (1)	37765	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Source(-)	Basic Latin : (:)	47364	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Source(-)	Basic Latin : (n)	239493	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Source(-)	Basic Latin : (e)	489957	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Source(-)	Basic Latin : (l)	212182	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Source(-)	Basic Latin : (p)	82587	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Source(-)	Basic Latin : (r)	250931	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Source(-)	Basic Latin : (i)	185312	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Source(-)	Basic Latin : (c)	122220	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Source(-)	Basic Latin : (o)	350313	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Source(-)	Basic Latin : (,)	63477	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Source(-)	Basic Latin : (D)	11894	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Source(-)	Basic Latin : (s)	311609	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Source(-)	Latin-1 Supplement: (ó)	25249	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Source(-)	Basic Latin : (y)	50666	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Source(-)	Basic Latin : (a)	443313	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Source(-)	Basic Latin : (t)	151912	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Source(-)	Basic Latin : (.)	43580	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Source(-)	Basic Latin : (\n)	38058	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Source(-)	Basic Latin : (2)	25524	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Source(-)	Basic Latin : (L)	8013	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Source(-)	Latin-1 Supplement: (í)	27074	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Source(-)	Basic Latin : (f)	20679	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Source(-)	Basic Latin : (m)	96714	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Source(-)	Basic Latin : (b)	53855	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Source(-)	Basic Latin : (v)	43247	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Source(-)	Basic Latin : (u)	162664	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Source(-)	Basic Latin : (d)	188120	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Source(-)	Basic Latin : (g)	37725	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Source(-)	Basic Latin : (3)	15111	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Source(-)	Basic Latin : (j)	24413	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Source(-)	General Punctuation : (“)	8389	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Source(-)	Basic Latin : (Q)	1867	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Source(-)	Basic Latin : (h)	50048	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Source(-)	Basic Latin : (z)	13265	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Source(-)	General Punctuation : (”)	6983	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Source(-)	Basic Latin : (4)	12853	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Source(-)	Basic Latin : (q)	45088	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Source(-)	Basic Latin : (5)	8849	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Source(-)	Basic Latin : (H)	7226	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Source(-)	Latin-1 Supplement: (ñ)	7392	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Source(-)	Basic Latin : (6)	8071	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Source(-)	Basic Latin : (7)	7287	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Source(-)	Basic Latin : (;)	7558	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Source(-)	Basic Latin : (8)	7037	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Source(-)	Basic Latin : (9)	6770	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Source(-)	Latin-1 Supplement: (á)	23667	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Source(-)	Basic Latin : (0)	6428	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Source(-)	Basic Latin : (Y)	10122	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Source(-)	Latin-1 Supplement: (ú)	5267	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Source(-)	Latin-1 Supplement: (é)	24966	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Source(-)	Basic Latin : (T)	7246	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Source(-)	Basic Latin : (x)	2145	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Source(-)	Basic Latin : (S)	19868	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Source(-)	Basic Latin : (M)	10946	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Source(-)	Basic Latin : (A)	20866	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Source(-)	Latin-1 Supplement: (É)	852	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Source(-)	Basic Latin : (C)	8826	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Source(-)	Basic Latin : (P)	12025	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Source(-)	Basic Latin : (J)	12435	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Source(-)	Basic Latin : (V)	2286	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Source(-)	Latin-1 Supplement: (¡)	3091	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Source(-)	Basic Latin : (!)	3094	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Source(-)	General Punctuation : (‘)	1543	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Source(-)	General Punctuation : (’)	1238	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Source(-)	Latin-1 Supplement: (ü)	283	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Source(-)	Latin-1 Supplement: (¿)	3631	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Source(-)	Basic Latin : (?)	3625	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Source(-)	Basic Latin : (O)	7735	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Source(-)	Basic Latin : (I)	8247	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Source(-)	Basic Latin : (U)	4444	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Source(-)	Basic Latin : (Z)	2372	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Source(-)	Basic Latin : (F)	520	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Source(-)	Basic Latin : (B)	4170	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Source(-)	Basic Latin : (R)	7213	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Source(-)	Basic Latin : (()	255	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Source(-)	Basic Latin : ())	255	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Source(-)	Basic Latin : (K)	2723	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Source(-)	Basic Latin : (-)	370	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Source(-)	General Punctuation : (—)	438	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Source(-)	Basic Latin : (X)	1223	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Source(-)	Latin-1 Supplement: (Á)	62	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Source(-)	Latin-1 Supplement: (Ú)	7	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Source(-)	Latin-1 Supplement: (Ó)	5	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Source(-)	Basic Latin : ([)	7	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Source(-)	Basic Latin : (])	7	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Source(-)	Basic Latin : (W)	436	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Source(-)	Latin-1 Supplement: («)	6	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Source(-)	Latin-1 Supplement: (»)	7	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Source(-)	Latin-1 Supplement: (Ñ)	9	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Aionian(+)	Basic Latin : (0)	130652	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Aionian(+)	Basic Latin : (1)	42499	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Aionian(+)	Basic Latin : (\t)	124392	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Aionian(+)	Basic Latin : (G)	3440	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Aionian(+)	Basic Latin : (E)	21064	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Aionian(+)	Basic Latin : (N)	6660	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Aionian(+)	Basic Latin : (n)	190775	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Aionian(+)	Basic Latin : ( )	691217	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Aionian(+)	Basic Latin : (e)	393438	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Aionian(+)	Basic Latin : (l)	170323	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Aionian(+)	Basic Latin : (p)	65589	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Aionian(+)	Basic Latin : (r)	200994	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Aionian(+)	Basic Latin : (i)	151215	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Aionian(+)	Basic Latin : (c)	98118	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Aionian(+)	Basic Latin : (o)	279616	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Aionian(+)	Basic Latin : (,)	50858	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Aionian(+)	Basic Latin : (D)	9785	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Aionian(+)	Basic Latin : (s)	250192	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Aionian(+)	Latin-1 Supplement: (ó)	20133	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Aionian(+)	Basic Latin : (y)	39663	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Aionian(+)	Basic Latin : (a)	351990	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Aionian(+)	Basic Latin : (t)	121877	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Aionian(+)	Basic Latin : (.)	35388	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Aionian(+)	Basic Latin : (\n)	31097	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Aionian(+)	Basic Latin : (2)	31179	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Aionian(+)	Basic Latin : (L)	7108	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Aionian(+)	Latin-1 Supplement: (í)	21366	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Aionian(+)	Basic Latin : (f)	16822	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Aionian(+)	Basic Latin : (m)	77147	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Aionian(+)	Basic Latin : (b)	43643	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Aionian(+)	Basic Latin : (v)	35354	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Aionian(+)	Basic Latin : (u)	128561	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Aionian(+)	Basic Latin : (d)	151558	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Aionian(+)	Basic Latin : (g)	29723	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Aionian(+)	Basic Latin : (3)	17225	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Aionian(+)	Basic Latin : (j)	19765	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Aionian(+)	Basic Latin : (:)	8354	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Aionian(+)	General Punctuation : (“)	7571	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Aionian(+)	Basic Latin : (Q)	1587	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Aionian(+)	Basic Latin : (h)	41802	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Aionian(+)	Basic Latin : (z)	10582	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Aionian(+)	General Punctuation : (”)	6261	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Aionian(+)	Basic Latin : (4)	20056	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Aionian(+)	Basic Latin : (q)	34370	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Aionian(+)	Basic Latin : (5)	10306	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Aionian(+)	Basic Latin : (H)	6864	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Aionian(+)	Latin-1 Supplement: (ñ)	5788	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Aionian(+)	Basic Latin : (6)	10763	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Aionian(+)	Basic Latin : (7)	7481	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Aionian(+)	Basic Latin : (;)	6608	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Aionian(+)	Basic Latin : (8)	7878	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Aionian(+)	Basic Latin : (9)	9307	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Aionian(+)	Latin-1 Supplement: (á)	20348	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Aionian(+)	Basic Latin : (Y)	9059	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Aionian(+)	Latin-1 Supplement: (ú)	4545	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Aionian(+)	Latin-1 Supplement: (é)	22067	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Aionian(+)	Basic Latin : (T)	6036	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Aionian(+)	Basic Latin : (x)	1842	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Aionian(+)	Basic Latin : (S)	14774	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Aionian(+)	Basic Latin : (M)	8153	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Aionian(+)	Basic Latin : (A)	16742	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Aionian(+)	Latin-1 Supplement: (É)	682	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Aionian(+)	Basic Latin : (C)	8211	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Aionian(+)	Basic Latin : (P)	10653	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Aionian(+)	Basic Latin : (J)	11165	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Aionian(+)	Basic Latin : (V)	2131	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Aionian(+)	Latin-1 Supplement: (¡)	2781	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Aionian(+)	Basic Latin : (!)	2783	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Aionian(+)	General Punctuation : (‘)	1476	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Aionian(+)	General Punctuation : (’)	1173	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Aionian(+)	Latin-1 Supplement: (ü)	186	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Aionian(+)	Latin-1 Supplement: (¿)	3195	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Aionian(+)	Basic Latin : (?)	3188	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Aionian(+)	Basic Latin : (O)	7319	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Aionian(+)	Basic Latin : (I)	6146	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Aionian(+)	Basic Latin : (U)	4308	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Aionian(+)	Basic Latin : (Z)	2324	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Aionian(+)	Basic Latin : (F)	381	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Aionian(+)	Basic Latin : (B)	3393	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Aionian(+)	Basic Latin : (R)	5417	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Aionian(+)	Basic Latin : (()	572	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Aionian(+)	Basic Latin : ())	572	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Aionian(+)	Basic Latin : (K)	2719	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Aionian(+)	Basic Latin : (-)	348	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Aionian(+)	General Punctuation : (—)	380	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Aionian(+)	Basic Latin : (X)	1213	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Aionian(+)	Latin-1 Supplement: (Á)	46	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Aionian(+)	Latin-1 Supplement: (Ú)	5	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Aionian(+)	Latin-1 Supplement: (Ó)	2	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Aionian(+)	Latin Extended-A : (ē)	18	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Aionian(+)	Latin Extended-A : (ō)	168	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Aionian(+)	Latin-1 Supplement: (ï)	2	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Aionian(+)	Latin-1 Supplement: (Ñ)	2	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Source	Basic Latin : (G)	4285	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Source	Basic Latin : (E)	24278	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Source	Basic Latin : (N)	7950	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Source	Basic Latin : ( )	941357	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Source	Basic Latin : (1)	37765	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Source	Basic Latin : (:)	47364	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Source	Basic Latin : (n)	239493	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Source	Basic Latin : (e)	489957	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Source	Basic Latin : (l)	212182	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Source	Basic Latin : (p)	82587	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Source	Basic Latin : (r)	250931	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Source	Basic Latin : (i)	185312	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Source	Basic Latin : (c)	122220	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Source	Basic Latin : (o)	350313	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Source	Basic Latin : (,)	63477	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Source	Basic Latin : (D)	11894	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Source	Basic Latin : (s)	311609	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Source	Latin-1 Supplement: (ó)	25249	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Source	Basic Latin : (y)	50666	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Source	Basic Latin : (a)	443313	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Source	Basic Latin : (t)	151912	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Source	Basic Latin : (.)	43580	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Source	Basic Latin : (\n)	38058	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Source	Basic Latin : (2)	25524	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Source	Basic Latin : (L)	8013	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Source	Latin-1 Supplement: (í)	27074	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Source	Basic Latin : (f)	20679	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Source	Basic Latin : (m)	96714	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Source	Basic Latin : (b)	53855	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Source	Basic Latin : (v)	43247	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Source	Basic Latin : (u)	162664	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Source	Basic Latin : (d)	188120	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Source	Basic Latin : (g)	37725	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Source	Basic Latin : (3)	15111	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Source	Basic Latin : (j)	24413	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Source	General Punctuation : (“)	8389	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Source	Basic Latin : (Q)	1867	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Source	Basic Latin : (h)	50048	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Source	Basic Latin : (z)	13265	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Source	General Punctuation : (”)	6983	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Source	Basic Latin : (4)	12853	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Source	Basic Latin : (q)	45088	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Source	Basic Latin : (5)	8849	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Source	Basic Latin : (H)	7226	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Source	Latin-1 Supplement: (ñ)	7392	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Source	Basic Latin : (6)	8071	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Source	Basic Latin : (7)	7287	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Source	Basic Latin : (;)	7558	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Source	Basic Latin : (8)	7037	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Source	Basic Latin : (9)	6770	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Source	Latin-1 Supplement: (á)	23667	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Source	Basic Latin : (0)	6428	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Source	Basic Latin : (Y)	10122	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Source	Latin-1 Supplement: (ú)	5267	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Source	Latin-1 Supplement: (é)	24966	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Source	Basic Latin : (T)	7246	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Source	Basic Latin : (x)	2145	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Source	Basic Latin : (S)	19868	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Source	Basic Latin : (M)	10946	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Source	Basic Latin : (A)	20866	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Source	Latin-1 Supplement: (É)	852	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Source	Basic Latin : (C)	8826	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Source	Basic Latin : (P)	12025	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Source	Basic Latin : (J)	12435	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Source	Basic Latin : (V)	2286	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Source	Latin-1 Supplement: (¡)	3091	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Source	Basic Latin : (!)	3094	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Source	General Punctuation : (‘)	1543	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Source	General Punctuation : (’)	1238	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Source	Latin-1 Supplement: (ü)	283	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Source	Latin-1 Supplement: (¿)	3631	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Source	Basic Latin : (?)	3625	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Source	Basic Latin : (O)	7735	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Source	Basic Latin : (I)	8247	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Source	Basic Latin : (U)	4444	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Source	Basic Latin : (Z)	2372	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Source	Basic Latin : (F)	520	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Source	Basic Latin : (B)	4170	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Source	Basic Latin : (R)	7213	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Source	Basic Latin : (()	255	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Source	Basic Latin : ())	255	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Source	Basic Latin : (K)	2723	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Source	Basic Latin : (-)	370	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Source	Basic Latin : (k)	98	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Source	General Punctuation : (—)	438	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Source	Basic Latin : (X)	1223	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Source	Latin-1 Supplement: (Á)	62	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Source	Latin-1 Supplement: (Ú)	7	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Source	Latin-1 Supplement: (Ó)	5	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Source	Latin-1 Supplement: (Í)	5	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Source	General Punctuation : (…)	1	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Source	Basic Latin : (")	2	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Source	Basic Latin : ([)	7	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Source	Basic Latin : (])	7	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Source	Basic Latin : (W)	436	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Source	Latin-1 Supplement: («)	6	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Source	Latin-1 Supplement: (»)	7	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Source	Latin-1 Supplement: (Ñ)	9	NOTICE
+Spanish---Biblia-Libre-Latino	UNICODE	Source	Basic Latin : (')	1	NOTICE
+
+# VERSIFICATION
+Spanish---Biblia-Libre-Latino	VERSIFICATION	Aionian	missing	042-LUK-017-036	WARN
+Spanish---Biblia-Libre-Latino	VERSIFICATION	Aionian	missing	044-ACT-008-037	WARN
+Spanish---Biblia-Libre-Latino	VERSIFICATION	Aionian	missing	044-ACT-015-034	WARN
+Spanish---Biblia-Libre-Latino	VERSIFICATION	Aionian	missing	044-ACT-024-007	WARN
+Spanish---Biblia-Libre-Latino	VERSIFICATION	Summary	missing	4	WARN
+Spanish---Biblia-Libre-Latino	VERSIFICATION	Summary	extra	0	NOTICE
+
+# ENCLOSURES
+Spanish---Biblia-Libre-Latino	ENCLOSURES	Source	()	255 / 255	NOTICE
+Spanish---Biblia-Libre-Latino	ENCLOSURES	Source	[]	7 / 7	NOTICE
+Spanish---Biblia-Libre-Latino	ENCLOSURES	Source	{}	0 / 0	NOTICE
+Spanish---Biblia-Libre-Latino	ENCLOSURES	Source	<>	0 / 0	NOTICE
+Spanish---Biblia-Libre-Latino	ENCLOSURES	Aionian	()	572 / 572	NOTICE
+Spanish---Biblia-Libre-Latino	ENCLOSURES	Aionian	[]	0 / 0	NOTICE
+Spanish---Biblia-Libre-Latino	ENCLOSURES	Aionian	\{\}	0 / 0	NOTICE
+Spanish---Biblia-Libre-Latino	ENCLOSURES	Aionian	<>	0 / 0	NOTICE
+Spanish---Biblia-Libre-Latino	ENCLOSURES	Source	(1/0)	NUM 31:43 (esta mitad consistía en trescientas treinta y siete mil quinientas ovejas,	WARN
+Spanish---Biblia-Libre-Latino	ENCLOSURES	Source	(0/1)	NUM 31:46 y dieciséis mil personas vírgenes),	WARN
+Spanish---Biblia-Libre-Latino	ENCLOSURES	Source	(1/0)	DEU 2:10 (Los emimeos vivían allí antes, un pueblo grande y numeroso, y alto como los de Anac.	WARN
+Spanish---Biblia-Libre-Latino	ENCLOSURES	Source	(0/1)	DEU 2:12 Los horeos también vivieron en Seir en el pasado, pero los hijos de Esaú los desalojaron. Los destruyeron de delante de ellos y vivieron en su lugar, como hizo Israel con la tierra de su posesión, que Yahvé les dio).	WARN
+Spanish---Biblia-Libre-Latino	ENCLOSURES	Source	(1/0)	DEU 2:20 (Eso también se considera tierra de refaítas. Los refaítas vivían allí en el pasado, pero los amonitas los llamaban zomzomeos,	WARN
+Spanish---Biblia-Libre-Latino	ENCLOSURES	Source	(0/1)	DEU 2:23 Luego los heveos, que vivían en aldeas hasta Gaza: los caftoreos, que salieron de Caftor, los destruyeron y vivieron en su lugar).	WARN
+Spanish---Biblia-Libre-Latino	ENCLOSURES	Source	(1/0)	DEU 3:13 y el resto de Galaad, y todo Basán, el reino de Og, lo di a la media tribu de Manasés: toda la región de Argob, todo Basán. (Lo mismo se llama la tierra de Refaim.	WARN
+Spanish---Biblia-Libre-Latino	ENCLOSURES	Source	(0/1)	DEU 3:14 Jair, hijo de Manasés, tomó toda la región de Argob, hasta la frontera de los gesuritas y los maacateos, y la llamó, hasta Basán, con su propio nombre, Havot Jair, hasta el día de hoy).	WARN
+Spanish---Biblia-Libre-Latino	ENCLOSURES	Source	(1/0)	DEU 10:6 (Los hijos de Israel viajaron desde Beerot Bene Jaacán hasta Moserah. Allí murió Aarón, y allí fue enterrado; y su hijo Eleazar ejerció el ministerio sacerdotal en su lugar.	WARN
+Spanish---Biblia-Libre-Latino	ENCLOSURES	Source	(0/1)	DEU 10:9 Por lo tanto, Leví no tiene parte ni herencia con sus hermanos; Yahvé es su herencia, según le habló Yahvé tu Dios).	WARN
+Spanish---Biblia-Libre-Latino	ENCLOSURES	Source	(1/0)	DEU 29:16 (porque ustedes saben cómo vivíamos en la tierra de Egipto, y cómo pasamos por en medio de las naciones por las que pasaron;	WARN
+Spanish---Biblia-Libre-Latino	ENCLOSURES	Source	(0/1)	DEU 29:17 y han visto sus abominaciones y sus ídolos de madera, piedra, plata y oro, que había entre ellos);	WARN
+Spanish---Biblia-Libre-Latino	ENCLOSURES	Source	(1/0)	JDG 9:17 (pues mi padre peleó por ustedes, y expuso su vida al peligro para librarlos de mano de Madián,	WARN
+Spanish---Biblia-Libre-Latino	ENCLOSURES	Source	(0/1)	JDG 9:18 y ustedes se han levantado hoy contra la casa de mi padre, y han matado a sus hijos, setenta hombres, sobre una misma piedra; y han puesto por rey sobre los de Siquem a Abimelec, hijo de su sierva, por cuanto es su hermano);	WARN
+Spanish---Biblia-Libre-Latino	ENCLOSURES	Source	(1/0)	JDG 20:27 Y los hijos de Israel consultaron a Yahvé (pues el arca del pacto de Dios estaba allí en aquellos días,	WARN
+Spanish---Biblia-Libre-Latino	ENCLOSURES	Source	(0/1)	JDG 20:28 y Finees hijo de Eleazar, hijo de Aarón, asistía delante de ella en aquellos días), y dijeron: “¿Volveré aún a salir a combatir contra los hijos de Benjamín mi hermano, o desistiré?”. Y Yahvé dijo: “Suban, porque mañana yo se los entregaré”.	WARN
+Spanish---Biblia-Libre-Latino	ENCLOSURES	Source	(1/0)	2SA 4:2 El hijo de Saúl tenía a su servicio a dos hombres que eran jefes de bandas de asalto; uno se llamaba Baana y el otro Recab. Ambos eran hijos de Rimón el beerotita, de la tribu de Benjamín (pues a Beerot se le considera parte de Benjamín,	WARN
+Spanish---Biblia-Libre-Latino	ENCLOSURES	Source	(0/1)	2SA 4:3 aunque los habitantes de Beerot huyeron a Gitaim y han vivido allí como extranjeros hasta el día de hoy).	WARN
+Spanish---Biblia-Libre-Latino	ENCLOSURES	Source	(1/0)	1KI 18:3 Acab llamó a Abdías, el administrador de su palacio. (Abdías era un fiel seguidor de Yahvé;	WARN
+Spanish---Biblia-Libre-Latino	ENCLOSURES	Source	(0/1)	1KI 18:4 cuando Jezabel estaba matando a los profetas de Yahvé, Abdías salvó a cien de ellos y los escondió en dos cuevas, cincuenta en cada una, y les dio comida y agua).	WARN
+Spanish---Biblia-Libre-Latino	ENCLOSURES	Source	(1/0)	1KI 21:25 (Realmente no hubo nadie que se vendiera tanto como Acab para hacer lo que a Yahvé no le agrada, incitado por su esposa Jezabel.	WARN
+Spanish---Biblia-Libre-Latino	ENCLOSURES	Source	(0/1)	1KI 21:26 Su conducta fue totalmente detestable, pues adoró a los ídolos tal como lo hacían los amorreos, a quienes Yahvé expulsó ante los israelitas).	WARN
+Spanish---Biblia-Libre-Latino	ENCLOSURES	Source	(1/0)	2KI 9:14 Entonces Jehú hijo de Josafat y nieto de Nimsí conspiró contra Joram. (En aquel tiempo Joram estaba defendiendo a Ramot de Galaad junto con todo Israel frente a Hazael, rey de Siria;	WARN
+Spanish---Biblia-Libre-Latino	ENCLOSURES	Source	(0/1)	2KI 9:15 pero el rey Joram había regresado a Jezreel para recuperarse de las heridas que los sirios le habían causado en la batalla). Así que Jehú dijo: “Si ustedes están de acuerdo conmigo, que nadie se escape de la ciudad para ir con el chisme a Jezreel”.	WARN
+Spanish---Biblia-Libre-Latino	ENCLOSURES	Source	(1/0)	2KI 13:5 (Yahvé le dio a Israel un libertador para que pudieran escapar del dominio de los sirios, y así los israelitas volvieron a vivir en sus casas como antes.	WARN
+Spanish---Biblia-Libre-Latino	ENCLOSURES	Source	(0/1)	2KI 13:6 Sin embargo, no se apartaron de los pecados con que la familia de Jeroboam hizo pecar a Israel, sino que persistieron en ellos; incluso la imagen de la diosa Asera permaneció en Samaria).	WARN
+Spanish---Biblia-Libre-Latino	ENCLOSURES	Source	(1/0)	1CH 5:1 Los hijos de Rubén, primogénito de Israel (pues él era el primogénito, pero por haber profanado la cama de su padre, su primogenitura fue entregada a los hijos de José, hijo de Israel; y la genealogía no debe contarse según la primogenitura.	WARN
+Spanish---Biblia-Libre-Latino	ENCLOSURES	Source	(0/1)	1CH 5:2 Porque Judá prevaleció sobre sus hermanos, y de él salió el líder; pero la primogenitura fue de José):	WARN
+Spanish---Biblia-Libre-Latino	ENCLOSURES	Source	(1/0)	2CH 5:11 Cuando los sacerdotes salieron del lugar santo (pues todos los sacerdotes que estaban allí se habían santificado sin importar su turno de servicio;	WARN
+Spanish---Biblia-Libre-Latino	ENCLOSURES	Source	(0/1)	2CH 5:12 y todos los levitas cantores, Asaf, Hemán, Jedutún, junto con sus hijos y sus hermanos, estaban vestidos de lino fino y tocaban platillos, arpas y liras, de pie al lado este del altar, acompañados por ciento veinte sacerdotes que tocaban trompetas);	WARN
+Spanish---Biblia-Libre-Latino	ENCLOSURES	Source	(1/0)	2CH 9:10 (Los siervos de Hiram y los siervos de Salomón, que traían oro de Ofir, también trajeron madera de sándalo y piedras preciosas.	WARN
+Spanish---Biblia-Libre-Latino	ENCLOSURES	Source	(0/1)	2CH 9:11 Con esa madera de sándalo, el rey hizo escaleras para el templo de Yahvé y para el palacio real, además de liras y arpas para los músicos. Nunca se había visto algo así en el territorio de Judá).	WARN
+Spanish---Biblia-Libre-Latino	ENCLOSURES	Source	[1/0]	ESG 4:18 [Oró al Señor, haciendo mención de todas las obras del Señor.	WARN
+Spanish---Biblia-Libre-Latino	ENCLOSURES	Source	[0/1]	ESG 4:47 Oh Dios, que tienes poder sobre todos, escucha la voz de los desesperados, y líbranos de la mano de los que traman el mal. Líbrame de mi temor.]	WARN
+Spanish---Biblia-Libre-Latino	ENCLOSURES	Source	[1/0]	ESG 10:4 [Mardoqueo dijo: “Estas cosas han venido de Dios.	WARN
+Spanish---Biblia-Libre-Latino	ENCLOSURES	Source	[0/1]	ESG 10:14 En el cuarto año del reinado de Ptolomeo y Cleopatra, Dositeo, que decía ser sacerdote y levita, y Ptolomeo su hijo trajeron esta carta de Purim, de la cual dijeron que era auténtica, y que Lisímaco, hijo de Ptolomeo, que estaba en Jerusalén, la había interpretado.]	WARN
+Spanish---Biblia-Libre-Latino	ENCLOSURES	Source	(1/0)	MAR 7:3 (Porque los fariseos y todos los judíos no comen si no se lavan las manos y los antebrazos, siguiendo la tradición de los ancianos.	WARN
+Spanish---Biblia-Libre-Latino	ENCLOSURES	Source	(0/1)	MAR 7:4 No comen cuando vienen de la plaza si no se bañan, y hay otras muchas cosas que han recibido para aferrarse a ellas: lavados de copas, cántaros, vasos de bronce y camillas).	WARN
+Spanish---Biblia-Libre-Latino	ENCLOSURES	Source	(1/0)	LUK 2:36 Había una tal Ana, profetisa, hija de Fanuel, de la tribu de Aser (era de edad avanzada, pues había vivido con un marido siete años desde su virginidad,	WARN
+Spanish---Biblia-Libre-Latino	ENCLOSURES	Source	(0/1)	LUK 2:37 y llevaba como ochenta y cuatro años de viuda), que no se apartaba del templo, adorando con ayunos y peticiones noche y día.	WARN
+Spanish---Biblia-Libre-Latino	ENCLOSURES	Source	(1/0)	ACT 1:18 (Con el pago de su iniquidad, este hombre compró un terreno; allí cayó de cabeza, su cuerpo se reventó y se le salieron las entrañas.	WARN
+Spanish---Biblia-Libre-Latino	ENCLOSURES	Source	(0/1)	ACT 1:19 Todos en Jerusalén se enteraron de esto, por lo que llamaron a aquel terreno Acéldama, que en su propia lengua significa “Campo de sangre”.)	WARN
+Spanish---Biblia-Libre-Latino	ENCLOSURES	Source	(1/0)	ROM 2:14 (porque cuando los gentiles que no tienen la ley hacen por naturaleza las cosas de la ley, éstos, no teniendo la ley, son una ley para sí mismos,	WARN
+Spanish---Biblia-Libre-Latino	ENCLOSURES	Source	(0/1)	ROM 2:15 en cuanto muestran la obra de la ley escrita en sus corazones, testificando con ellos su conciencia, y sus pensamientos entre sí acusándolos o bien excusándolos)	WARN
+Spanish---Biblia-Libre-Latino	ENCLOSURES	Aionian	(1/0)	004 NUM 031 043 (esta mitad consistía en trescientas treinta y siete mil quinientas ovejas,	WARN
+Spanish---Biblia-Libre-Latino	ENCLOSURES	Aionian	(0/1)	004 NUM 031 046 y dieciséis mil personas vírgenes),	WARN
+Spanish---Biblia-Libre-Latino	ENCLOSURES	Aionian	(1/0)	005 DEU 002 010 (Los emimeos vivían allí antes, un pueblo grande y numeroso, y alto como los de Anac.	WARN
+Spanish---Biblia-Libre-Latino	ENCLOSURES	Aionian	(0/1)	005 DEU 002 012 Los horeos también vivieron en Seir en el pasado, pero los hijos de Esaú los desalojaron. Los destruyeron de delante de ellos y vivieron en su lugar, como hizo Israel con la tierra de su posesión, que Yahvé les dio).	WARN
+Spanish---Biblia-Libre-Latino	ENCLOSURES	Aionian	(1/0)	005 DEU 002 020 (Eso también se considera tierra de refaítas. Los refaítas vivían allí en el pasado, pero los amonitas los llamaban zomzomeos,	WARN
+Spanish---Biblia-Libre-Latino	ENCLOSURES	Aionian	(0/1)	005 DEU 002 023 Luego los heveos, que vivían en aldeas hasta Gaza: los caftoreos, que salieron de Caftor, los destruyeron y vivieron en su lugar).	WARN
+Spanish---Biblia-Libre-Latino	ENCLOSURES	Aionian	(1/0)	005 DEU 003 013 y el resto de Galaad, y todo Basán, el reino de Og, lo di a la media tribu de Manasés: toda la región de Argob, todo Basán. (Lo mismo se llama la tierra de Refaim.	WARN
+Spanish---Biblia-Libre-Latino	ENCLOSURES	Aionian	(0/1)	005 DEU 003 014 Jair, hijo de Manasés, tomó toda la región de Argob, hasta la frontera de los gesuritas y los maacateos, y la llamó, hasta Basán, con su propio nombre, Havot Jair, hasta el día de hoy).	WARN
+Spanish---Biblia-Libre-Latino	ENCLOSURES	Aionian	(1/0)	005 DEU 010 006 (Los hijos de Israel viajaron desde Beerot Bene Jaacán hasta Moserah. Allí murió Aarón, y allí fue enterrado; y su hijo Eleazar ejerció el ministerio sacerdotal en su lugar.	WARN
+Spanish---Biblia-Libre-Latino	ENCLOSURES	Aionian	(0/1)	005 DEU 010 009 Por lo tanto, Leví no tiene parte ni herencia con sus hermanos; Yahvé es su herencia, según le habló Yahvé tu Dios).	WARN
+Spanish---Biblia-Libre-Latino	ENCLOSURES	Aionian	(1/0)	005 DEU 029 016 (porque ustedes saben cómo vivíamos en la tierra de Egipto, y cómo pasamos por en medio de las naciones por las que pasaron;	WARN
+Spanish---Biblia-Libre-Latino	ENCLOSURES	Aionian	(0/1)	005 DEU 029 017 y han visto sus abominaciones y sus ídolos de madera, piedra, plata y oro, que había entre ellos);	WARN
+Spanish---Biblia-Libre-Latino	ENCLOSURES	Aionian	(1/0)	007 JDG 009 017 (pues mi padre peleó por ustedes, y expuso su vida al peligro para librarlos de mano de Madián,	WARN
+Spanish---Biblia-Libre-Latino	ENCLOSURES	Aionian	(0/1)	007 JDG 009 018 y ustedes se han levantado hoy contra la casa de mi padre, y han matado a sus hijos, setenta hombres, sobre una misma piedra; y han puesto por rey sobre los de Siquem a Abimelec, hijo de su sierva, por cuanto es su hermano);	WARN
+Spanish---Biblia-Libre-Latino	ENCLOSURES	Aionian	(1/0)	007 JDG 020 027 Y los hijos de Israel consultaron a Yahvé (pues el arca del pacto de Dios estaba allí en aquellos días,	WARN
+Spanish---Biblia-Libre-Latino	ENCLOSURES	Aionian	(0/1)	007 JDG 020 028 y Finees hijo de Eleazar, hijo de Aarón, asistía delante de ella en aquellos días), y dijeron: “¿Volveré aún a salir a combatir contra los hijos de Benjamín mi hermano, o desistiré?”. Y Yahvé dijo: “Suban, porque mañana yo se los entregaré”.	WARN
+Spanish---Biblia-Libre-Latino	ENCLOSURES	Aionian	(1/0)	010 2SA 004 002 El hijo de Saúl tenía a su servicio a dos hombres que eran jefes de bandas de asalto; uno se llamaba Baana y el otro Recab. Ambos eran hijos de Rimón el beerotita, de la tribu de Benjamín (pues a Beerot se le considera parte de Benjamín,	WARN
+Spanish---Biblia-Libre-Latino	ENCLOSURES	Aionian	(0/1)	010 2SA 004 003 aunque los habitantes de Beerot huyeron a Gitaim y han vivido allí como extranjeros hasta el día de hoy).	WARN
+Spanish---Biblia-Libre-Latino	ENCLOSURES	Aionian	(1/0)	011 1KI 018 003 Acab llamó a Abdías, el administrador de su palacio. (Abdías era un fiel seguidor de Yahvé;	WARN
+Spanish---Biblia-Libre-Latino	ENCLOSURES	Aionian	(0/1)	011 1KI 018 004 cuando Jezabel estaba matando a los profetas de Yahvé, Abdías salvó a cien de ellos y los escondió en dos cuevas, cincuenta en cada una, y les dio comida y agua).	WARN
+Spanish---Biblia-Libre-Latino	ENCLOSURES	Aionian	(1/0)	011 1KI 021 025 (Realmente no hubo nadie que se vendiera tanto como Acab para hacer lo que a Yahvé no le agrada, incitado por su esposa Jezabel.	WARN
+Spanish---Biblia-Libre-Latino	ENCLOSURES	Aionian	(0/1)	011 1KI 021 026 Su conducta fue totalmente detestable, pues adoró a los ídolos tal como lo hacían los amorreos, a quienes Yahvé expulsó ante los israelitas).	WARN
+Spanish---Biblia-Libre-Latino	ENCLOSURES	Aionian	(1/0)	012 2KI 009 014 Entonces Jehú hijo de Josafat y nieto de Nimsí conspiró contra Joram. (En aquel tiempo Joram estaba defendiendo a Ramot de Galaad junto con todo Israel frente a Hazael, rey de Siria;	WARN
+Spanish---Biblia-Libre-Latino	ENCLOSURES	Aionian	(0/1)	012 2KI 009 015 pero el rey Joram había regresado a Jezreel para recuperarse de las heridas que los sirios le habían causado en la batalla). Así que Jehú dijo: “Si ustedes están de acuerdo conmigo, que nadie se escape de la ciudad para ir con el chisme a Jezreel”.	WARN
+Spanish---Biblia-Libre-Latino	ENCLOSURES	Aionian	(1/0)	012 2KI 013 005 (Yahvé le dio a Israel un libertador para que pudieran escapar del dominio de los sirios, y así los israelitas volvieron a vivir en sus casas como antes.	WARN
+Spanish---Biblia-Libre-Latino	ENCLOSURES	Aionian	(0/1)	012 2KI 013 006 Sin embargo, no se apartaron de los pecados con que la familia de Jeroboam hizo pecar a Israel, sino que persistieron en ellos; incluso la imagen de la diosa Asera permaneció en Samaria).	WARN
+Spanish---Biblia-Libre-Latino	ENCLOSURES	Aionian	(1/0)	013 1CH 005 001 Los hijos de Rubén, primogénito de Israel (pues él era el primogénito, pero por haber profanado la cama de su padre, su primogenitura fue entregada a los hijos de José, hijo de Israel; y la genealogía no debe contarse según la primogenitura.	WARN
+Spanish---Biblia-Libre-Latino	ENCLOSURES	Aionian	(0/1)	013 1CH 005 002 Porque Judá prevaleció sobre sus hermanos, y de él salió el líder; pero la primogenitura fue de José):	WARN
+Spanish---Biblia-Libre-Latino	ENCLOSURES	Aionian	(1/0)	014 2CH 005 011 Cuando los sacerdotes salieron del lugar santo (pues todos los sacerdotes que estaban allí se habían santificado sin importar su turno de servicio;	WARN
+Spanish---Biblia-Libre-Latino	ENCLOSURES	Aionian	(0/1)	014 2CH 005 012 y todos los levitas cantores, Asaf, Hemán, Jedutún, junto con sus hijos y sus hermanos, estaban vestidos de lino fino y tocaban platillos, arpas y liras, de pie al lado este del altar, acompañados por ciento veinte sacerdotes que tocaban trompetas);	WARN
+Spanish---Biblia-Libre-Latino	ENCLOSURES	Aionian	(1/0)	014 2CH 009 010 (Los siervos de Hiram y los siervos de Salomón, que traían oro de Ofir, también trajeron madera de sándalo y piedras preciosas.	WARN
+Spanish---Biblia-Libre-Latino	ENCLOSURES	Aionian	(0/1)	014 2CH 009 011 Con esa madera de sándalo, el rey hizo escaleras para el templo de Yahvé y para el palacio real, además de liras y arpas para los músicos. Nunca se había visto algo así en el territorio de Judá).	WARN
+Spanish---Biblia-Libre-Latino	ENCLOSURES	Aionian	(1/0)	041 MAR 007 003 (Porque los fariseos y todos los judíos no comen si no se lavan las manos y los antebrazos, siguiendo la tradición de los ancianos.	WARN
+Spanish---Biblia-Libre-Latino	ENCLOSURES	Aionian	(0/1)	041 MAR 007 004 No comen cuando vienen de la plaza si no se bañan, y hay otras muchas cosas que han recibido para aferrarse a ellas: lavados de copas, cántaros, vasos de bronce y camillas).	WARN
+Spanish---Biblia-Libre-Latino	ENCLOSURES	Aionian	(1/0)	042 LUK 002 036 Había una tal Ana, profetisa, hija de Fanuel, de la tribu de Aser (era de edad avanzada, pues había vivido con un marido siete años desde su virginidad,	WARN
+Spanish---Biblia-Libre-Latino	ENCLOSURES	Aionian	(0/1)	042 LUK 002 037 y llevaba como ochenta y cuatro años de viuda), que no se apartaba del templo, adorando con ayunos y peticiones noche y día.	WARN
+Spanish---Biblia-Libre-Latino	ENCLOSURES	Aionian	(1/0)	044 ACT 001 018 (Con el pago de su iniquidad, este hombre compró un terreno; allí cayó de cabeza, su cuerpo se reventó y se le salieron las entrañas.	WARN
+Spanish---Biblia-Libre-Latino	ENCLOSURES	Aionian	(0/1)	044 ACT 001 019 Todos en Jerusalén se enteraron de esto, por lo que llamaron a aquel terreno Acéldama, que en su propia lengua significa “Campo de sangre”.)	WARN
+Spanish---Biblia-Libre-Latino	ENCLOSURES	Aionian	(1/0)	045 ROM 002 014 (porque cuando los gentiles que no tienen la ley hacen por naturaleza las cosas de la ley, éstos, no teniendo la ley, son una ley para sí mismos,	WARN
+Spanish---Biblia-Libre-Latino	ENCLOSURES	Aionian	(0/1)	045 ROM 002 015 en cuanto muestran la obra de la ley escrita en sus corazones, testificando con ellos su conciencia, y sus pensamientos entre sí acusándolos o bien excusándolos)	WARN
+Spanish---Biblia-Libre-Latino	ENCLOSURES	Summary	lines	44 / 40	WARN
+
+# UNEXPECTED
+Spanish---Biblia-Libre-Latino	UNEXPECTED	Source/Aionian	(~)	0/0	NOTICE
+Spanish---Biblia-Libre-Latino	UNEXPECTED	Source/Aionian	(`)	0/0	NOTICE
+Spanish---Biblia-Libre-Latino	UNEXPECTED	Source/Aionian	(@)	0/0	NOTICE
+Spanish---Biblia-Libre-Latino	UNEXPECTED	Source/Aionian	(#)	0/0	NOTICE
+Spanish---Biblia-Libre-Latino	UNEXPECTED	Source/Aionian	($)	0/0	NOTICE
+Spanish---Biblia-Libre-Latino	UNEXPECTED	Source/Aionian	(%)	0/0	NOTICE
+Spanish---Biblia-Libre-Latino	UNEXPECTED	Source/Aionian	(^)	0/0	NOTICE
+Spanish---Biblia-Libre-Latino	UNEXPECTED	Source/Aionian	(&)	0/0	NOTICE
+Spanish---Biblia-Libre-Latino	UNEXPECTED	Source/Aionian	(*)	0/0	NOTICE
+Spanish---Biblia-Libre-Latino	UNEXPECTED	Source/Aionian	(_)	0/0	NOTICE
+Spanish---Biblia-Libre-Latino	UNEXPECTED	Source/Aionian	(+)	0/0	NOTICE
+Spanish---Biblia-Libre-Latino	UNEXPECTED	Source/Aionian	(=)	0/0	NOTICE
+Spanish---Biblia-Libre-Latino	UNEXPECTED	Source/Aionian	(|)	0/0	NOTICE
+Spanish---Biblia-Libre-Latino	UNEXPECTED	Source/Aionian	(\)	0/0	NOTICE
+Spanish---Biblia-Libre-Latino	UNEXPECTED	Source/Aionian	(/)	0/0	NOTICE
+Spanish---Biblia-Libre-Latino	UNEXPECTED	Source/Aionian	Summary	0/0	NOTICE
+
+# NUMERALS
+Spanish---Biblia-Libre-Latino	NUMERALS	Source	2	EZR 2:3 Los descendientes de Paros: 2,172.	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Source	2	EZR 2:4 Los descendientes de Sefatías: 372.	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Source	5	EZR 2:5 Los descendientes de Ara: 775.	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Source	2	EZR 2:6 Los descendientes de Pahat Moab (de la línea de Jesúa y Joab): 2,812.	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Source	4	EZR 2:7 Los descendientes de Elam: 1,254.	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Source	5	EZR 2:8 Los descendientes de Zatu: 945.	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Source	0	EZR 2:9 Los descendientes de Zacai: 760.	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Source	2	EZR 2:10 Los descendientes de Bani: 642.	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Source	3	EZR 2:11 Los descendientes de Bebai: 623.	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Source	2	EZR 2:12 Los descendientes de Azgad: 1,222.	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Source	6	EZR 2:13 Los descendientes de Adonicam: 666.	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Source	6	EZR 2:14 Los descendientes de Bigvai: 2,056.	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Source	4	EZR 2:15 Los descendientes de Adín: 454.	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Source	8	EZR 2:16 Los descendientes de Ater (de la línea de Ezequías): 98.	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Source	3	EZR 2:17 Los descendientes de Bezai: 323.	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Source	2	EZR 2:18 Los descendientes de Jora: 112.	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Source	3	EZR 2:19 Los descendientes de Hasum: 223.	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Source	5	EZR 2:20 Los descendientes de Gibar: 95.	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Source	3	EZR 2:21 Los de Belén: 123.	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Source	6	EZR 2:22 Los de Netofa: 56.	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Source	8	EZR 2:23 Los de Anatot: 128.	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Source	2	EZR 2:24 Los de Azmavet: 42.	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Source	3	EZR 2:25 Los de Quiriat Jearim, Cefira y Beerot: 743.	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Source	1	EZR 2:26 Los de Ramá y Geba: 621.	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Source	2	EZR 2:27 Los de Micmas: 122.	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Source	3	EZR 2:28 Los de Betel y Hai: 223.	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Source	2	EZR 2:29 Los de Nebo: 52.	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Source	6	EZR 2:30 Los de Magbis: 156.	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Source	4	EZR 2:31 Los del otro Elam: 1,254.	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Source	0	EZR 2:32 Los de Harim: 320.	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Source	5	EZR 2:33 Los de Lod, Hadid y Ono: 725.	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Source	5	EZR 2:34 Los de Jericó: 345.	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Source	0	EZR 2:35 Los de Senaa: 3,630.	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Source	3	EZR 2:36 Los sacerdotes: los descendientes de Jedaías (de la familia de Jesúa): 973.	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Source	2	EZR 2:37 Los descendientes de Imer: 1,052.	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Source	7	EZR 2:38 Los descendientes de Pasur: 1,247.	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Source	7	EZR 2:39 Los descendientes de Harim: 1,017.	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Source	4	EZR 2:40 Los levitas: los descendientes de Jesúa y Cadmiel (de la línea de Hodavías): 74.	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Source	8	EZR 2:41 Los cantores: los descendientes de Asaf: 128.	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Source	9	EZR 2:42 Los descendientes de los porteros: los de Salum, Ater, Talmón, Acub, Hatita y Sobai: 139 en total.	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Source	2	EZR 2:58 El total de los sirvientes del templo y de los descendientes de los siervos de Salomón fue de 392.	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Source	2	EZR 2:60 los descendientes de Delaía, Tobías y Necoda: 652.	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Source	0	EZR 2:64 La asamblea total era de 42,360 personas,	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Source	0	EZR 2:65 sin contar a sus siervos y siervas, que eran 7,337; también tenían 200 cantores y cantoras.	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Source	5	EZR 2:66 Tenían 736 caballos, 245 mulas,	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Source	0	EZR 2:67 435 camellos y 6,720 burros.	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Source	0	EZR 2:69 Según sus posibilidades, entregaron al tesoro para la obra: 61,000 monedas de oro (dáricos), cerca de 3,000 kilos de plata (5,000 minas) y 100 túnicas para los sacerdotes.	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Source	0	EZR 8:3 De los descendientes de Secanías (de la línea de Paros): Zacarías, y con él se registraron 150 hombres.	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Source	0	EZR 8:4 De los descendientes de Pahat Moab: Eliehoenai hijo de Zerahías, y con él 200 hombres.	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Source	0	EZR 8:5 De los descendientes de Secanías: el hijo de Jahaziel, y con él 300 hombres.	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Source	0	EZR 8:6 De los descendientes de Adín: Ebed hijo de Jonatán, y con él 50 hombres.	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Source	0	EZR 8:7 De los descendientes de Elam: Jesaías hijo de Atalía, y con él 70 hombres.	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Source	0	EZR 8:8 De los descendientes de Sefatías: Zebadías hijo de Miguel, y con él 80 hombres.	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Source	8	EZR 8:9 De los descendientes de Joab: Obadías hijo de Jehiel, y con él 218 hombres.	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Source	0	EZR 8:10 De los descendientes de Selomit: el hijo de Josifías, y con él 160 hombres.	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Source	8	EZR 8:11 De los descendientes de Bebai: Zacarías hijo de Bebai, y con él 28 hombres.	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Source	0	EZR 8:12 De los descendientes de Azgad: Johanán hijo de Hacatán, y con él 110 hombres.	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Source	0	EZR 8:13 De los descendientes de Adonicam (los últimos en llegar): Elifelet, Jeiel y Semaías, y con ellos 60 hombres.	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Source	0	EZR 8:14 De los descendientes de Bigvai: Utai y Zabud, y con ellos 70 hombres.	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Source	8	EZR 8:18 Como la mano bondadosa de nuestro Dios estaba con nosotros, nos enviaron a Serebías, un hombre muy capaz, descendiente de Mahli, quien era hijo de Leví y nieto de Israel. Él vino con sus hijos y hermanos, 18 hombres en total.	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Source	0	EZR 8:19 También enviaron a Hasabías y a Jesaías, de los descendientes de Merari, junto con sus hermanos y sus hijos, 20 hombres más.	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Source	0	EZR 8:20 Además, enviaron a 220 servidores del templo. Estos eran trabajadores que David y sus oficiales habían asignado para ayudar a los levitas. Todos ellos fueron registrados por nombre.	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Source	0	EZR 8:26 Les entregué bajo inventario: 22,000 kilos de plata, 3,400 kilos en utensilios de plata, 3,400 kilos de oro,	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Source	0	EZR 8:27 20 copas de oro que valían 1,000 monedas de oro (dracmas), y dos vasijas de bronce fino y brillante, tan valiosas como el oro.	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Source	2	EZR 8:35 Entonces los que habían regresado del cautiverio ofrecieron holocaustos al Dios de Israel: 12 toros por todo Israel, 96 carneros, 77 corderos y 12 machos cabríos como sacrificio por el pecado. Todo esto fue un holocausto para Yahvé.	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Source	2	NEH 7:8 Los descendientes de Paros: 2,172.	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Source	2	NEH 7:9 Los descendientes de Sefatías: 372.	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Source	2	NEH 7:10 Los descendientes de Ara: 652.	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Source	8	NEH 7:11 Los descendientes de Pahat Moab (línea de Jesúa y Joab): 2,818.	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Source	4	NEH 7:12 Los descendientes de Elam: 1,254.	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Source	5	NEH 7:13 Los descendientes de Zatu: 845.	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Source	0	NEH 7:14 Los descendientes de Zacai: 760.	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Source	8	NEH 7:15 Los descendientes de Binúi: 648.	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Source	8	NEH 7:16 Los descendientes de Bebai: 628.	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Source	2	NEH 7:17 Los descendientes de Azgad: 2,322.	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Source	7	NEH 7:18 Los descendientes de Adonicam: 667.	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Source	7	NEH 7:19 Los descendientes de Bigvai: 2,067.	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Source	5	NEH 7:20 Los descendientes de Adín: 655.	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Source	8	NEH 7:21 Los descendientes de Ater (línea de Ezequías): 98.	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Source	8	NEH 7:22 Los descendientes de Hasum: 328.	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Source	4	NEH 7:23 Los descendientes de Bezai: 324.	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Source	2	NEH 7:24 Los descendientes de Harif: 112.	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Source	5	NEH 7:25 Los descendientes de Gabaón: 95.	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Source	8	NEH 7:26 Los hombres de Belén y de Netofa: 188.	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Source	8	NEH 7:27 Los hombres de Anatot: 128.	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Source	2	NEH 7:28 Los hombres de Bet Azmavet: 42.	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Source	3	NEH 7:29 Los hombres de Quiriat Jearim, Cefira y Beerot: 743.	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Source	1	NEH 7:30 Los hombres de Ramá y Geba: 621.	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Source	2	NEH 7:31 Los hombres de Micmas: 122.	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Source	3	NEH 7:32 Los hombres de Betel y Hai: 123.	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Source	2	NEH 7:33 Los hombres del otro Nebo: 52.	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Source	4	NEH 7:34 Los descendientes del otro Elam: 1,254.	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Source	0	NEH 7:35 Los descendientes de Harim: 320.	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Source	5	NEH 7:36 Los de Jericó: 345.	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Source	1	NEH 7:37 Los de Lod, Hadid y Ono: 721.	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Source	0	NEH 7:38 Los descendientes de Senaa: 3,930.	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Source	3	NEH 7:39 Sacerdotes: los descendientes de Jedaías (familia de Jesúa): 973.	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Source	2	NEH 7:40 Los descendientes de Imer: 1,052.	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Source	7	NEH 7:41 Los descendientes de Pasur: 1,247.	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Source	7	NEH 7:42 Los descendientes de Harim: 1,017.	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Source	4	NEH 7:43 Levitas: los descendientes de Jesúa, de Cadmiel y de la línea de Hodeva: 74.	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Source	8	NEH 7:44 Cantores: los descendientes de Asaf: 148.	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Source	8	NEH 7:45 Porteros: los descendientes de Salum, Ater, Talmón, Acub, Hatita y Sobai: 138 en total.	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Source	2	NEH 7:60 El total de los sirvientes del templo y de los descendientes de los siervos de Salomón fue de 392.	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Source	2	NEH 7:62 los descendientes de Delaía, Tobías y Necoda: 642.	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Source	0	NEH 7:66 La asamblea total era de 42,360 personas,	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Source	5	NEH 7:67 sin contar a sus siervos y siervas, que eran 7,337; también tenían 245 cantores y cantoras.	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Source	5	NEH 7:68 Tenían 736 caballos, 245 mulas,	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Source	0	NEH 7:69 435 camellos y 6,720 burros.	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Source	0	NEH 7:70 Algunos de los jefes de familia dieron ofrendas para la obra. El gobernador entregó al tesoro 1,000 monedas de oro (dáricos), 50 tazones y 530 túnicas para los sacerdotes.	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Source	0	NEH 7:71 Otros jefes de familia entregaron para el tesoro de la obra 20,000 dáricos de oro y cerca de 1,300 kilos de plata (2,200 minas).	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Source	7	NEH 7:72 El resto del pueblo dio un total de 20,000 dáricos de oro, cerca de 1,200 kilos de plata y 67 túnicas para los sacerdotes.	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Source	1	LUK 11:2 Y les dijo: “Cuando oren, digan: 1 ‘Padre nuestro que estás en los cielos, 2 santificado sea tu nombre. 1 Venga tu Reino. 2 Hágase tu voluntad, como en el cielo, así también en la tierra. 1	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Source	1	LUK 11:3 El pan nuestro de cada día, dánoslo hoy. 1	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Source	2	LUK 11:4 Y perdónanos nuestros pecados, 2 porque también nosotros perdonamos a todos los que nos deben. 1 Y no nos metas en tentación, 2 mas líbranos del mal’”.	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Source	2	LUK 20:17 Pero él, mirándolos, dijo: “¿Qué significa entonces esto que está escrito: 1 La piedra que desecharon los constructores 2 se ha convertido en la principal piedra angular?	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Source	2	LUK 20:42 Pues el mismo David dice en el libro de los Salmos: 1 ‘Dijo el Señor a mi Señor: 2 Siéntate a mi derecha, 2	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Source	count	117	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Aionian	2	015-EZR-002-003 Los descendientes de Paros: 2,172.	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Aionian	372	015-EZR-002-004 Los descendientes de Sefatías: 372.	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Aionian	775	015-EZR-002-005 Los descendientes de Ara: 775.	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Aionian	2	015-EZR-002-006 Los descendientes de Pahat Moab (de la línea de Jesúa y Joab): 2,812.	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Aionian	1	015-EZR-002-007 Los descendientes de Elam: 1,254.	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Aionian	945	015-EZR-002-008 Los descendientes de Zatu: 945.	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Aionian	760	015-EZR-002-009 Los descendientes de Zacai: 760.	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Aionian	642	015-EZR-002-010 Los descendientes de Bani: 642.	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Aionian	623	015-EZR-002-011 Los descendientes de Bebai: 623.	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Aionian	1	015-EZR-002-012 Los descendientes de Azgad: 1,222.	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Aionian	666	015-EZR-002-013 Los descendientes de Adonicam: 666.	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Aionian	2	015-EZR-002-014 Los descendientes de Bigvai: 2,056.	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Aionian	454	015-EZR-002-015 Los descendientes de Adín: 454.	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Aionian	98	015-EZR-002-016 Los descendientes de Ater (de la línea de Ezequías): 98.	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Aionian	323	015-EZR-002-017 Los descendientes de Bezai: 323.	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Aionian	112	015-EZR-002-018 Los descendientes de Jora: 112.	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Aionian	223	015-EZR-002-019 Los descendientes de Hasum: 223.	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Aionian	95	015-EZR-002-020 Los descendientes de Gibar: 95.	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Aionian	123	015-EZR-002-021 Los de Belén: 123.	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Aionian	56	015-EZR-002-022 Los de Netofa: 56.	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Aionian	128	015-EZR-002-023 Los de Anatot: 128.	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Aionian	42	015-EZR-002-024 Los de Azmavet: 42.	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Aionian	743	015-EZR-002-025 Los de Quiriat Jearim, Cefira y Beerot: 743.	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Aionian	621	015-EZR-002-026 Los de Ramá y Geba: 621.	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Aionian	122	015-EZR-002-027 Los de Micmas: 122.	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Aionian	223	015-EZR-002-028 Los de Betel y Hai: 223.	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Aionian	52	015-EZR-002-029 Los de Nebo: 52.	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Aionian	156	015-EZR-002-030 Los de Magbis: 156.	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Aionian	1	015-EZR-002-031 Los del otro Elam: 1,254.	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Aionian	320	015-EZR-002-032 Los de Harim: 320.	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Aionian	725	015-EZR-002-033 Los de Lod, Hadid y Ono: 725.	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Aionian	345	015-EZR-002-034 Los de Jericó: 345.	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Aionian	3	015-EZR-002-035 Los de Senaa: 3,630.	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Aionian	973	015-EZR-002-036 Los sacerdotes: los descendientes de Jedaías (de la familia de Jesúa): 973.	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Aionian	1	015-EZR-002-037 Los descendientes de Imer: 1,052.	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Aionian	1	015-EZR-002-038 Los descendientes de Pasur: 1,247.	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Aionian	1	015-EZR-002-039 Los descendientes de Harim: 1,017.	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Aionian	74	015-EZR-002-040 Los levitas: los descendientes de Jesúa y Cadmiel (de la línea de Hodavías): 74.	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Aionian	128	015-EZR-002-041 Los cantores: los descendientes de Asaf: 128.	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Aionian	139	015-EZR-002-042 Los descendientes de los porteros: los de Salum, Ater, Talmón, Acub, Hatita y Sobai: 139 en total.	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Aionian	392	015-EZR-002-058 El total de los sirvientes del templo y de los descendientes de los siervos de Salomón fue de 392.	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Aionian	652	015-EZR-002-060 los descendientes de Delaía, Tobías y Necoda: 652.	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Aionian	42	015-EZR-002-064 La asamblea total era de 42,360 personas,	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Aionian	7	015-EZR-002-065 sin contar a sus siervos y siervas, que eran 7,337; también tenían 200 cantores y cantoras.	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Aionian	736	015-EZR-002-066 Tenían 736 caballos, 245 mulas,	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Aionian	435	015-EZR-002-067 435 camellos y 6,720 burros.	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Aionian	61	015-EZR-002-069 Según sus posibilidades, entregaron al tesoro para la obra: 61,000 monedas de oro (dáricos), cerca de 3,000 kilos de plata (5,000 minas) y 100 túnicas para los sacerdotes.	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Aionian	150	015-EZR-008-003 De los descendientes de Secanías (de la línea de Paros): Zacarías, y con él se registraron 150 hombres.	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Aionian	200	015-EZR-008-004 De los descendientes de Pahat Moab: Eliehoenai hijo de Zerahías, y con él 200 hombres.	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Aionian	300	015-EZR-008-005 De los descendientes de Secanías: el hijo de Jahaziel, y con él 300 hombres.	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Aionian	50	015-EZR-008-006 De los descendientes de Adín: Ebed hijo de Jonatán, y con él 50 hombres.	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Aionian	70	015-EZR-008-007 De los descendientes de Elam: Jesaías hijo de Atalía, y con él 70 hombres.	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Aionian	80	015-EZR-008-008 De los descendientes de Sefatías: Zebadías hijo de Miguel, y con él 80 hombres.	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Aionian	218	015-EZR-008-009 De los descendientes de Joab: Obadías hijo de Jehiel, y con él 218 hombres.	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Aionian	160	015-EZR-008-010 De los descendientes de Selomit: el hijo de Josifías, y con él 160 hombres.	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Aionian	28	015-EZR-008-011 De los descendientes de Bebai: Zacarías hijo de Bebai, y con él 28 hombres.	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Aionian	110	015-EZR-008-012 De los descendientes de Azgad: Johanán hijo de Hacatán, y con él 110 hombres.	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Aionian	60	015-EZR-008-013 De los descendientes de Adonicam (los últimos en llegar): Elifelet, Jeiel y Semaías, y con ellos 60 hombres.	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Aionian	70	015-EZR-008-014 De los descendientes de Bigvai: Utai y Zabud, y con ellos 70 hombres.	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Aionian	18	015-EZR-008-018 Como la mano bondadosa de nuestro Dios estaba con nosotros, nos enviaron a Serebías, un hombre muy capaz, descendiente de Mahli, quien era hijo de Leví y nieto de Israel. Él vino con sus hijos y hermanos, 18 hombres en total.	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Aionian	20	015-EZR-008-019 También enviaron a Hasabías y a Jesaías, de los descendientes de Merari, junto con sus hermanos y sus hijos, 20 hombres más.	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Aionian	220	015-EZR-008-020 Además, enviaron a 220 servidores del templo. Estos eran trabajadores que David y sus oficiales habían asignado para ayudar a los levitas. Todos ellos fueron registrados por nombre.	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Aionian	22	015-EZR-008-026 Les entregué bajo inventario: 22,000 kilos de plata, 3,400 kilos en utensilios de plata, 3,400 kilos de oro,	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Aionian	20	015-EZR-008-027 20 copas de oro que valían 1,000 monedas de oro (dracmas), y dos vasijas de bronce fino y brillante, tan valiosas como el oro.	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Aionian	12	015-EZR-008-035 Entonces los que habían regresado del cautiverio ofrecieron holocaustos al Dios de Israel: 12 toros por todo Israel, 96 carneros, 77 corderos y 12 machos cabríos como sacrificio por el pecado. Todo esto fue un holocausto para Yahvé.	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Aionian	2	016-NEH-007-008 Los descendientes de Paros: 2,172.	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Aionian	372	016-NEH-007-009 Los descendientes de Sefatías: 372.	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Aionian	652	016-NEH-007-010 Los descendientes de Ara: 652.	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Aionian	2	016-NEH-007-011 Los descendientes de Pahat Moab (línea de Jesúa y Joab): 2,818.	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Aionian	1	016-NEH-007-012 Los descendientes de Elam: 1,254.	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Aionian	845	016-NEH-007-013 Los descendientes de Zatu: 845.	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Aionian	760	016-NEH-007-014 Los descendientes de Zacai: 760.	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Aionian	648	016-NEH-007-015 Los descendientes de Binúi: 648.	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Aionian	628	016-NEH-007-016 Los descendientes de Bebai: 628.	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Aionian	2	016-NEH-007-017 Los descendientes de Azgad: 2,322.	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Aionian	667	016-NEH-007-018 Los descendientes de Adonicam: 667.	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Aionian	2	016-NEH-007-019 Los descendientes de Bigvai: 2,067.	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Aionian	655	016-NEH-007-020 Los descendientes de Adín: 655.	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Aionian	98	016-NEH-007-021 Los descendientes de Ater (línea de Ezequías): 98.	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Aionian	328	016-NEH-007-022 Los descendientes de Hasum: 328.	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Aionian	324	016-NEH-007-023 Los descendientes de Bezai: 324.	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Aionian	112	016-NEH-007-024 Los descendientes de Harif: 112.	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Aionian	95	016-NEH-007-025 Los descendientes de Gabaón: 95.	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Aionian	188	016-NEH-007-026 Los hombres de Belén y de Netofa: 188.	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Aionian	128	016-NEH-007-027 Los hombres de Anatot: 128.	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Aionian	42	016-NEH-007-028 Los hombres de Bet Azmavet: 42.	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Aionian	743	016-NEH-007-029 Los hombres de Quiriat Jearim, Cefira y Beerot: 743.	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Aionian	621	016-NEH-007-030 Los hombres de Ramá y Geba: 621.	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Aionian	122	016-NEH-007-031 Los hombres de Micmas: 122.	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Aionian	123	016-NEH-007-032 Los hombres de Betel y Hai: 123.	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Aionian	52	016-NEH-007-033 Los hombres del otro Nebo: 52.	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Aionian	1	016-NEH-007-034 Los descendientes del otro Elam: 1,254.	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Aionian	320	016-NEH-007-035 Los descendientes de Harim: 320.	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Aionian	345	016-NEH-007-036 Los de Jericó: 345.	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Aionian	721	016-NEH-007-037 Los de Lod, Hadid y Ono: 721.	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Aionian	3	016-NEH-007-038 Los descendientes de Senaa: 3,930.	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Aionian	973	016-NEH-007-039 Sacerdotes: los descendientes de Jedaías (familia de Jesúa): 973.	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Aionian	1	016-NEH-007-040 Los descendientes de Imer: 1,052.	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Aionian	1	016-NEH-007-041 Los descendientes de Pasur: 1,247.	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Aionian	1	016-NEH-007-042 Los descendientes de Harim: 1,017.	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Aionian	74	016-NEH-007-043 Levitas: los descendientes de Jesúa, de Cadmiel y de la línea de Hodeva: 74.	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Aionian	148	016-NEH-007-044 Cantores: los descendientes de Asaf: 148.	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Aionian	138	016-NEH-007-045 Porteros: los descendientes de Salum, Ater, Talmón, Acub, Hatita y Sobai: 138 en total.	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Aionian	392	016-NEH-007-060 El total de los sirvientes del templo y de los descendientes de los siervos de Salomón fue de 392.	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Aionian	642	016-NEH-007-062 los descendientes de Delaía, Tobías y Necoda: 642.	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Aionian	42	016-NEH-007-066 La asamblea total era de 42,360 personas,	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Aionian	7	016-NEH-007-067 sin contar a sus siervos y siervas, que eran 7,337; también tenían 245 cantores y cantoras.	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Aionian	736	016-NEH-007-068 Tenían 736 caballos, 245 mulas,	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Aionian	435	016-NEH-007-069 435 camellos y 6,720 burros.	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Aionian	1	016-NEH-007-070 Algunos de los jefes de familia dieron ofrendas para la obra. El gobernador entregó al tesoro 1,000 monedas de oro (dáricos), 50 tazones y 530 túnicas para los sacerdotes.	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Aionian	20	016-NEH-007-071 Otros jefes de familia entregaron para el tesoro de la obra 20,000 dáricos de oro y cerca de 1,300 kilos de plata (2,200 minas).	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Aionian	20	016-NEH-007-072 El resto del pueblo dio un total de 20,000 dáricos de oro, cerca de 1,200 kilos de plata y 67 túnicas para los sacerdotes.	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Aionian	16	041-MAR-016-009 (note: The most reliable and earliest manuscripts do not include Mark 16:9-20.) Habiendo pues resucitado Jesús por la mañana el primer día de la semana, se apareció primeramente a María Magdalena, de quien había echado siete demonios.	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Aionian	1	042-LUK-011-002 Y les dijo: “Cuando oren, digan: 1 ‘Padre nuestro que estás en los cielos, 2 santificado sea tu nombre. 1 Venga tu Reino. 2 Hágase tu voluntad, como en el cielo, así también en la tierra. 1	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Aionian	1	042-LUK-011-003 El pan nuestro de cada día, dánoslo hoy. 1	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Aionian	2	042-LUK-011-004 Y perdónanos nuestros pecados, 2 porque también nosotros perdonamos a todos los que nos deben. 1 Y no nos metas en tentación, 2 mas líbranos del mal’”.	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Aionian	1	042-LUK-020-017 Pero él, mirándolos, dijo: “¿Qué significa entonces esto que está escrito: 1 La piedra que desecharon los constructores 2 se ha convertido en la principal piedra angular?	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Aionian	1	042-LUK-020-042 Pues el mismo David dice en el libro de los Salmos: 1 ‘Dijo el Señor a mi Señor: 2 Siéntate a mi derecha, 2	WARN
+Spanish---Biblia-Libre-Latino	NUMERALS	Aionian	count	118	WARN
+
+# CHECK DATA
+
+# COMPARE TEXT WITH VERSE CAPTIONS
+
+# RAWFIX CHANGES
+
+# SKIPPED
+
+# TALLIES
+
+# TEST WORDS
+
+# TEXT REPAIR
+
+# UNTRANSLATE COMPARE
+
+# UNTRANSLATE COUNT
+
+# UNTRANSLATE REVERSE
+
+# DONE THANK YOU AND YOU ARE WELCOME
